@@ -1,0 +1,20 @@
+---
+layout: base.njk
+title: 농장 소식 · 허브 활용팁
+description: 맨발의농부의 수확·출고 소식, 생허브 보관법과 카페·베이커리 활용팁, 농장 이야기를 전합니다.
+---
+<section class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+  <p class="text-xs font-semibold uppercase tracking-wider text-sage">Farm News &amp; Herb Tips</p>
+  <h1 class="mt-1.5 text-2xl font-bold text-forest sm:text-3xl">맨발의농부 소식 · 허브 이야기</h1>
+  <div class="mt-6 flex flex-wrap gap-2">
+    {%- for c in ["전체", "수확·출고 소식", "허브 활용팁", "농장 이야기"] %}
+    <button type="button" data-news-filter="{{ c }}" class="news-filter-btn {% if loop.first %}is-active{% endif %} rounded-full px-4 py-2 text-xs font-semibold transition sm:text-sm">{{ c }}</button>
+    {%- endfor %}
+  </div>
+  <div id="newsGrid" class="mt-6 grid gap-5 md:grid-cols-3">
+    {%- for post in collections.news %}
+      {% include "news-card.njk" %}
+    {%- endfor %}
+  </div>
+  <p id="newsEmpty" class="mt-6 hidden rounded-2xl border border-dashed border-line bg-white p-8 text-center text-sm text-earth">해당 분류의 소식이 아직 없습니다.</p>
+</section>

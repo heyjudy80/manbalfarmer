@@ -1,0 +1,182 @@
+{
+  "items": [
+    {
+      "id": "rosemary",
+      "name": "로즈마리",
+      "subtitle": "데코용 · 요리 · 실습 인기",
+      "categories": [
+        "데코용"
+      ],
+      "badge": "데코용 / 다용도",
+      "icon": "🌲",
+      "specs": [
+        "50g",
+        "100g"
+      ],
+      "smartstore": "https://smartstore.naver.com/manbalfarmer/products/5506024589",
+      "desc": "진한 솔향과 단단한 줄기 덕분에 케이크, 스테이크, 구움과자 데코는 물론 학교 요리·원예 실습에서도 가장 많이 찾는 허브입니다.",
+      "usage": "케이크·휘낭시에 데코, 스테이크·포카치아 가니시, 원예·요리 실습",
+      "target": "베이커리, 카페, 레스토랑, 학교 실습",
+      "storage": "키친타월로 감싸 밀폐용기에 넣어 냉장(1~4℃) 보관 시 7일 이상 신선도 유지",
+      "coupang": ""
+    },
+    {
+      "id": "applemint-drink",
+      "name": "애플민트 (음료용)",
+      "subtitle": "모히또 · 에이드 · 허브티",
+      "categories": [
+        "음료용"
+      ],
+      "badge": "음료용",
+      "icon": "🍹",
+      "specs": [
+        "50g",
+        "100g"
+      ],
+      "smartstore": "https://smartstore.naver.com/manbalfarmer/products/13329872215",
+      "desc": "달콤하고 상쾌한 사과향이 살아 있는 음료 전용 선별입니다. 잔에 넉넉히 넣기 좋은 풍성한 잎과 줄기 위주로 담아냅니다.",
+      "usage": "에이드, 모히또, 샹그리아, 허브티 베이스 및 토핑",
+      "target": "카페, 바(Bar), 학교 조리·음료 실습",
+      "storage": "물기가 닿지 않게 소분 밀폐 후 냉장 보관(잎이 여려 냉해 주의)",
+      "coupang": ""
+    },
+    {
+      "id": "applemint-deco",
+      "name": "애플민트 (데코용)",
+      "subtitle": "케이크 · 디저트 · 음료 토핑",
+      "categories": [
+        "데코용"
+      ],
+      "badge": "데코용",
+      "icon": "🍰",
+      "specs": [
+        "20g",
+        "50g"
+      ],
+      "smartstore": "https://smartstore.naver.com/manbalfarmer/products/5505993375",
+      "desc": "케이크와 디저트 위에 올렸을 때 가장 예쁘게 보이도록 잎 크기와 잎맥 상태가 균일한 생잎만 선별한 데코 전용 품목입니다.",
+      "usage": "생크림 케이크, 타르트, 푸딩, 시그니처 음료 가니시",
+      "target": "베이커리, 디저트 카페",
+      "storage": "키친타월을 바닥에 깔고 밀폐용기에 담아 냉장 보관",
+      "coupang": ""
+    },
+    {
+      "id": "spearmint",
+      "name": "스피아민트",
+      "subtitle": "청량한 향 · 음료 & 데코 겸용",
+      "categories": [
+        "데코용",
+        "음료용"
+      ],
+      "badge": "데코용 / 음료용",
+      "icon": "🍃",
+      "specs": [
+        "50g"
+      ],
+      "smartstore": "https://smartstore.naver.com/manbalfarmer/products/10875115815",
+      "desc": "애플민트보다 잎 표면이 매끄럽고 깔끔하며 청량한 민트향이 특징입니다. 칵테일·에이드와 모던한 디저트 플레이팅에 잘 어울립니다.",
+      "usage": "모히또, 아이스티 가니시, 초콜릿·아이스크림 디저트 데코",
+      "target": "카페, 디저트 전문점",
+      "storage": "젖은 키친타월을 얇게 두르고 밀폐해 냉장 보관",
+      "coupang": ""
+    },
+    {
+      "id": "common-thyme",
+      "name": "커먼타임",
+      "subtitle": "은은한 허브향 · 베이커리 & 요리",
+      "categories": [
+        "데코용"
+      ],
+      "badge": "데코용",
+      "icon": "🌿",
+      "specs": [
+        "30g",
+        "50g"
+      ],
+      "smartstore": "https://smartstore.naver.com/manbalfarmer/products/11690767436",
+      "desc": "작고 단정한 잎이 촘촘히 달려 있어 구움과자, 타르트, 스테이크 플레이팅에 고급스러운 포인트를 더해줍니다.",
+      "usage": "마들렌·스콘·타르트 데코, 스테이크 및 양식 플레이팅",
+      "target": "베이커리, 브런치 카페, 조리 실습",
+      "storage": "습기에 약하므로 마른 키친타월에 싸서 밀폐 냉장 보관",
+      "coupang": ""
+    },
+    {
+      "id": "lemon-thyme",
+      "name": "레몬타임",
+      "subtitle": "상큼한 레몬향 · 디저트 데코",
+      "categories": [
+        "데코용"
+      ],
+      "badge": "데코용",
+      "icon": "🍋",
+      "specs": [
+        "30g",
+        "50g"
+      ],
+      "smartstore": "https://smartstore.naver.com/manbalfarmer/products/6275319383",
+      "desc": "커먼타임의 형태에 상큼한 레몬 시트러스 향이 더해진 허브입니다. 레몬 케이크, 과일 타르트, 양식 플레이팅에 특히 인기가 많습니다.",
+      "usage": "레몬/과일 디저트 데코, 타르트, 해산물·치킨 요리 가니시",
+      "target": "베이커리, 디저트 카페",
+      "storage": "통풍이 너무 세지 않게 밀폐용기에 담아 냉장 보관",
+      "coupang": ""
+    },
+    {
+      "id": "jasminum-polyanthum",
+      "name": "학자스민",
+      "subtitle": "여리여리한 라인 · 케이크 데코",
+      "categories": [
+        "데코용"
+      ],
+      "badge": "데코용",
+      "icon": "🌸",
+      "specs": [
+        "30장",
+        "50장"
+      ],
+      "smartstore": "https://smartstore.naver.com/manbalfarmer/products/9333879306",
+      "desc": "가늘고 유연한 줄기와 잎 라인이 아름다워 웨딩 케이크, 생크림 케이크, 플라워 디저트 연출에 꾸준히 사랑받는 데코 허브입니다.",
+      "usage": "홀케이크·도시락 케이크 데코, 플라워·원예 실습",
+      "target": "수제 케이크 전문점, 베이커리, 학교 원예·플라워 실습",
+      "storage": "줄기가 꺾이지 않도록 여유 있는 용기에 키친타월과 함께 냉장 보관",
+      "coupang": ""
+    },
+    {
+      "id": "catnip",
+      "name": "캣닢",
+      "subtitle": "고양이 전용 · 데코용 제외 품목",
+      "categories": [
+        "반려동물용"
+      ],
+      "badge": "반려동물용",
+      "icon": "🐾",
+      "specs": [
+        "30g"
+      ],
+      "smartstore": "https://smartstore.naver.com/manbalfarmer/products/10096808673",
+      "desc": "데코용 허브와 분리되어 관리되는 반려묘 전용 생허브입니다. 무농약 인증 환경에서 자란 생잎으로 고양이 간식·놀이용으로 적합합니다.",
+      "usage": "반려묘 급여, 수제 간식, 캣토이 활용",
+      "target": "반려동물 보호자, 펫샵·펫베이커리",
+      "storage": "소분 후 냉장 보관하거나 서늘한 그늘에서 건조해 장기 보관",
+      "coupang": ""
+    },
+    {
+      "id": "smudge-stick",
+      "name": "스머지스틱",
+      "subtitle": "천연 허브 인센스 · 공간 정화·향",
+      "categories": [
+        "스머지스틱"
+      ],
+      "badge": "스머지스틱",
+      "icon": "🪵",
+      "specs": [
+        "1세트(2개)"
+      ],
+      "smartstore": "https://smartstore.naver.com/manbalfarmer/products/5953063566",
+      "desc": "직접 키운 로즈마리 등 허브를 정성껏 묶어 말린 천연 스머지스틱입니다. 공간 탈취, 명상, 선물용이나 카페·매장 인테리어 소품으로 인기가 많습니다.",
+      "usage": "천연 인센스(향 피우기), 공간 정화, 카페·소품샵 인테리어 및 선물용",
+      "target": "카페·소품샵, 인테리어, 선물·힐링 용도",
+      "storage": "직사광선과 습기를 피해 서늘하고 통풍이 잘되는 곳에 건조 보관",
+      "coupang": ""
+    }
+  ]
+}

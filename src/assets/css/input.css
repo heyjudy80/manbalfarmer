@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { background-color: #FAF8F3; color: #1F2924; font-family: "Noto Sans KR", Inter, sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* 소식 본문 (마크다운) */
+.prose-farm p { margin-top: 0.9rem; line-height: 1.85; }
+.prose-farm h2 { margin-top: 1.8rem; font-size: 1.25rem; font-weight: 700; color: #1E3A2F; }
+.prose-farm h3 { margin-top: 1.4rem; font-size: 1.1rem; font-weight: 700; color: #1E3A2F; }
+.prose-farm ul { margin-top: 0.8rem; padding-left: 1.2rem; list-style: disc; }
+.prose-farm ol { margin-top: 0.8rem; padding-left: 1.2rem; list-style: decimal; }
+.prose-farm li { margin-top: 0.3rem; }
+.prose-farm img { margin-top: 1.2rem; border-radius: 1rem; width: 100%; height: auto; }
+.prose-farm a { color: #4A7C59; text-decoration: underline; }
+.prose-farm strong { color: #1E3A2F; }
+details[open] .faq-icon { transform: rotate(45deg); }
+
+@layer components {
+  .filter-btn, .news-filter-btn { @apply border border-line bg-white text-forest hover:bg-sand; }
+  .filter-btn.is-active, .news-filter-btn.is-active { @apply border-forest bg-forest text-cream hover:bg-forest; }
+  .guide-tab { @apply border border-line bg-white text-forest hover:bg-sand; }
+  .guide-tab.is-active { @apply border-forest bg-forest text-cream hover:bg-forest; }
+}

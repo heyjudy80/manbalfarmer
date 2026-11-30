@@ -1,0 +1,207 @@
+---
+layout: base.njk
+permalink: /
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+  {%- for f in faqs.items %}
+    { "@type": "Question", "name": {{ f.q | json | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | json | safe }} } }{% if not loop.last %},{% endif %}
+  {%- endfor %}
+  ]
+}
+</script>
+
+{%- if banner.enabled %}
+<section aria-label="시즌 안내" class="border-b border-line bg-sage/10">
+  <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+    <div class="flex items-start gap-3">
+      {%- if banner.label %}<span class="shrink-0 rounded-full bg-forest px-2.5 py-1 text-[11px] font-bold text-cream">{{ banner.label }}</span>{% endif %}
+      <div>
+        <p class="text-sm font-bold text-forest">{{ banner.title }}</p>
+        {%- if banner.text %}<p class="mt-0.5 text-xs leading-relaxed text-forest/75">{{ banner.text }}</p>{% endif %}
+      </div>
+    </div>
+    {%- if banner.link %}
+    <a href="{{ banner.link }}" class="shrink-0 self-start rounded-full bg-forest px-4 py-2 text-xs font-semibold text-cream transition hover:bg-moss sm:self-center">{{ banner.linkText or "자세히 보기" }} →</a>
+    {%- endif %}
+  </div>
+</section>
+{%- endif %}
+
+<section id="top" class="mx-auto max-w-6xl px-4 pb-12 pt-8 sm:px-6 sm:pt-12">
+  <div class="grid items-center gap-8 lg:grid-cols-12">
+    <div class="lg:col-span-6">
+      <div class="mb-4 inline-flex flex-wrap items-center gap-2">
+        <span class="rounded-full border border-sage/30 bg-sage/10 px-3 py-1 text-xs font-semibold text-forest">당일 수확 · 당일 발송</span>
+        <button type="button" data-open="certModal" class="rounded-full border border-earth/30 bg-sand px-3 py-1 text-xs font-semibold text-forest transition hover:border-forest hover:bg-forest hover:text-cream">무농약 인증 {{ site.cert.number }} (인증서 보기)</button>
+      </div>
+      <h1 class="text-3xl font-bold leading-snug tracking-tight text-forest sm:text-4xl lg:text-[42px]">
+        밭에서 막 딴 신선함 그대로,<br />
+        카페와 학교로 보내는 친환경 허브
+      </h1>
+      <p class="mt-4 text-sm leading-relaxed text-forest/75 sm:text-base">
+        로즈마리, 음료용·데코용 애플민트, 스피아민트, 커먼타임, 레몬타임, 학자스민, 캣닢, 그리고 스머지스틱까지.
+        필요한 용도와 규격에 맞춰 당일 수확한 생허브만 골라 당일 출고합니다.
+      </p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a href="#herbs" class="rounded-full bg-forest px-6 py-3 text-sm font-semibold text-cream transition hover:bg-moss">허브 9종 자세히 보기</a>
+        <button type="button" data-open="channelModal" class="rounded-full border border-forest/25 bg-white px-5 py-3 text-sm font-semibold text-forest transition hover:border-forest hover:bg-sand">스마트스토어{% if site.coupang %} · 쿠팡{% endif %} 구매하기</button>
+      </div>
+      <dl class="mt-8 grid grid-cols-3 gap-4 border-t border-line pt-6 text-left">
+        <div><dt class="text-xs text-earth">주문 마감</dt><dd class="mt-1 text-sm font-bold text-forest">{{ site.orderCutoffShort }}</dd></div>
+        <div><dt class="text-xs text-earth">재배 기준</dt><dd class="mt-1 text-sm font-bold text-forest">무농약 인증</dd></div>
+        <div><dt class="text-xs text-earth">주력 공급</dt><dd class="mt-1 text-sm font-bold text-forest">카페·베이커리·학교</dd></div>
+      </dl>
+    </div>
+    <div class="lg:col-span-6">
+      <div class="overflow-hidden rounded-3xl border border-line bg-sand shadow-sm">
+        <picture>
+          <source type="image/webp" srcset="/assets/img/hero-800.webp 800w, /assets/img/hero-1200.webp 1200w" sizes="(min-width: 1024px) 560px, 100vw" />
+          <img src="/assets/img/hero-1200.jpg" width="1200" height="670" fetchpriority="high" alt="당일 수확한 로즈마리, 애플민트, 타임 등 무농약 생허브 바구니" class="h-64 w-full object-cover sm:h-80 lg:h-[420px]" />
+        </picture>
+        <div class="flex flex-wrap items-center justify-between gap-2 bg-white px-5 py-3.5 text-xs text-forest/75">
+          <span>오늘의 수확: 로즈마리 · 민트 · 타임 · 학자스민 · 캣닢 · 스머지스틱 정상 출고</span>
+          <span class="font-semibold text-sage">주문 마감: {{ site.orderCutoffShort }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="promises" class="border-y border-line bg-sand/60 py-14">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <p class="text-xs font-semibold uppercase tracking-wider text-sage">Why Choose Us</p>
+      <h2 class="mt-1.5 text-2xl font-bold text-forest sm:text-3xl">재고를 쌓아두지 않고, 주문에 맞춰 수확합니다</h2>
+    </div>
+    <div class="mt-8 grid gap-5 md:grid-cols-3">
+      <article class="rounded-2xl border border-line bg-white p-6">
+        <div class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-sage/10 text-lg">🌱</div>
+        <h3 class="text-lg font-bold text-forest">당일 수확 · 당일 발송</h3>
+        <p class="mt-2 text-sm leading-relaxed text-forest/75">미리 꺾어 냉장고에 묵혀두지 않습니다. 평일 낮 12시 전 주문은 당일 수확해 바로 포장·발송하므로 매장과 교실에 도착했을 때 향과 탄력이 살아 있습니다.</p>
+      </article>
+      <article class="rounded-2xl border border-line bg-white p-6">
+        <div class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-sage/10 text-lg">📜</div>
+        <h3 class="text-lg font-bold text-forest">무농약 인증 재배</h3>
+        <p class="mt-2 text-sm leading-relaxed text-forest/75">음료에 직접 담그고 케이크·요리에 그대로 올리는 생허브이기에 더욱 까다롭게 키웁니다. {{ site.cert.issuer }}의 무농약농산물 인증({{ site.cert.number }})을 받아 관리합니다.</p>
+        <button type="button" data-open="certModal" class="mt-3 text-xs font-semibold text-sage underline">인증서 보기</button>
+      </article>
+      <article class="rounded-2xl border border-line bg-white p-6">
+        <div class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-sage/10 text-lg">🧁</div>
+        <h3 class="text-lg font-bold text-forest">용도별 선별 · 맞춤 포장</h3>
+        <p class="mt-2 text-sm leading-relaxed text-forest/75">같은 애플민트라도 음료용과 데코용을 구분해 선별합니다. 소량 테스트가 필요한 카페·베이커리부터 수업 일정에 맞춰야 하는 학교 실습용까지 유연하게 대응합니다.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="herbs" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+  <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+    <div>
+      <p class="text-xs font-semibold uppercase tracking-wider text-sage">Herb Catalog ({{ herbs.items.length }} Varieties)</p>
+      <h2 class="mt-1.5 text-2xl font-bold text-forest sm:text-3xl">취급 허브 {{ herbs.items.length }}종 한눈에 보기</h2>
+      <p class="mt-2 text-sm text-forest/75">용도별 필터를 눌러 매장과 수업에 맞는 허브를 확인해 보세요. 카드를 누르면 보관법과 포장 단위가 열립니다.</p>
+    </div>
+    <div class="w-full md:w-64">
+      <label for="herbSearch" class="sr-only">허브 검색</label>
+      <input id="herbSearch" type="search" placeholder="허브명 또는 용도 검색 (예: 케이크, 모히또)" class="w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm text-forest placeholder:text-earth/70 focus:border-sage focus:outline-none" />
+    </div>
+  </div>
+  <div id="filterTabs" class="mt-6 flex flex-wrap gap-2">
+    {%- set cats = ["데코용", "음료용", "반려동물용", "스머지스틱"] %}
+    <button type="button" data-filter="전체" class="filter-btn is-active rounded-full px-4 py-2 text-xs font-semibold transition sm:text-sm">전체 ({{ herbs.items.length }})</button>
+    {%- for c in cats %}
+    <button type="button" data-filter="{{ c }}" class="filter-btn rounded-full px-4 py-2 text-xs font-semibold transition sm:text-sm">{{ c }} ({{ herbs.items | countCat(c) }})</button>
+    {%- endfor %}
+  </div>
+  <p id="herbCountLabel" class="mt-4 text-xs font-medium text-earth">총 {{ herbs.items.length }}개 품목이 표시되고 있습니다.</p>
+  <div id="herbGrid" class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    {%- for h in herbs.items %}
+    <a href="/herbs/{{ h.id }}/" data-herb-id="{{ h.id }}" data-categories="{{ h.categories | join(',') }}" data-search="{{ [h.name, h.subtitle, h.usage, h.desc] | join(' ') }}" class="herb-card group flex flex-col justify-between rounded-2xl border border-line bg-white p-5 text-left transition hover:-translate-y-0.5 hover:border-sage hover:shadow-md">
+      <div>
+        <div class="flex items-center justify-between gap-2">
+          <span class="rounded-full bg-sage/10 px-2.5 py-1 text-[11px] font-semibold text-forest">{{ h.badge }}</span>
+          <span class="text-xl" aria-hidden="true">{{ h.icon }}</span>
+        </div>
+        <h3 class="mt-3 text-lg font-bold text-forest group-hover:text-sage">{{ h.name }}</h3>
+        <p class="mt-1 text-xs font-medium text-earth">{{ h.subtitle }}</p>
+        <p class="mt-2.5 line-clamp-2 text-xs leading-relaxed text-forest/75">{{ h.desc }}</p>
+        <p class="mt-2 text-[11px] font-semibold text-forest/70">포장: {{ h.specs | join(' · ') }}</p>
+      </div>
+      <div class="mt-4 flex items-center justify-between border-t border-line/70 pt-3 text-xs font-semibold text-sage">
+        <span>보관법 · 상세 보기</span><span aria-hidden="true">→</span>
+      </div>
+    </a>
+    {%- endfor %}
+  </div>
+  <div id="herbEmpty" class="mt-4 hidden rounded-2xl border border-dashed border-line bg-white p-10 text-center text-sm text-earth">검색 조건에 맞는 허브가 없습니다. 필터를 '전체'로 변경해 보세요.</div>
+</section>
+
+<section id="b2b-guide" class="border-y border-line bg-sand/60 py-14">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <p class="text-xs font-semibold uppercase tracking-wider text-sage">For Cafe, Bakery &amp; School</p>
+      <h2 class="mt-1.5 text-2xl font-bold text-forest sm:text-3xl">업종·목적별 주문 및 활용 가이드</h2>
+    </div>
+    <div class="mt-6 flex gap-2 border-b border-line pb-3" role="tablist">
+      {%- for key, g in guide %}
+      <button type="button" data-guide="{{ key }}" role="tab" class="guide-tab {% if loop.first %}is-active{% endif %} rounded-xl px-5 py-2.5 text-sm font-semibold transition">{{ g.tab }}</button>
+      {%- endfor %}
+    </div>
+    {%- for key, g in guide %}
+    <div data-guide-panel="{{ key }}" class="guide-panel {% if not loop.first %}hidden{% endif %} mt-6 rounded-2xl border border-line bg-white p-6 sm:p-8">
+      <h3 class="text-xl font-bold text-forest">{{ g.title }}</h3>
+      <p class="mt-2 text-sm text-forest/75">{{ g.desc }}</p>
+      <div class="mt-6 grid gap-4 md:grid-cols-3">
+        {%- for p in g.points %}
+        <div class="rounded-2xl bg-cream p-4">
+          <p class="text-sm font-bold text-forest">{{ p.label }}</p>
+          <p class="mt-1.5 text-xs leading-relaxed text-forest/80">{{ p.text }}</p>
+        </div>
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section id="farm-news" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+  <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+    <div>
+      <p class="text-xs font-semibold uppercase tracking-wider text-sage">Farm News &amp; Herb Tips</p>
+      <h2 class="mt-1.5 text-2xl font-bold text-forest sm:text-3xl">맨발의농부 소식 · 허브 이야기</h2>
+      <p class="mt-2 text-sm text-forest/75">수확 현황과 허브 보관·활용 팁을 꾸준히 전해 드립니다.</p>
+    </div>
+    <a href="/news/" class="self-start rounded-full border border-forest/30 bg-white px-4 py-2 text-xs font-semibold text-forest transition hover:border-forest hover:bg-sand sm:text-sm">전체 소식 보기 →</a>
+  </div>
+  <div class="mt-6 grid gap-5 md:grid-cols-3">
+    {%- for post in collections.news | limit(3) %}
+      {% include "news-card.njk" %}
+    {%- endfor %}
+  </div>
+</section>
+
+<section id="faq" class="mx-auto max-w-4xl px-4 py-14 sm:px-6">
+  <div class="text-center">
+    <p class="text-xs font-semibold uppercase tracking-wider text-sage">FAQ</p>
+    <h2 class="mt-1.5 text-2xl font-bold text-forest sm:text-3xl">자주 묻는 질문</h2>
+    <p class="mt-2 text-sm text-forest/75">검색과 상담에서 가장 많이 물어보시는 내용을 정리했습니다.</p>
+  </div>
+  <div class="mt-8 space-y-3">
+    {%- for f in faqs.items %}
+    <details class="overflow-hidden rounded-2xl border border-line bg-white">
+      <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-left text-sm font-bold text-forest hover:bg-cream/60 sm:text-base">
+        <span>Q. {{ f.q }}</span><span class="faq-icon text-sage transition-transform duration-200" aria-hidden="true">+</span>
+      </summary>
+      <div class="border-t border-line/60 bg-cream/40 px-5 py-4 text-sm leading-relaxed text-forest/80">{{ f.a }}</div>
+    </details>
+    {%- endfor %}
+  </div>
+</section>
+
+<script id="herbData" type="application/json">
+[{%- for h in herbs.items %}{"id":{{ h.id | json | safe }},"name":{{ h.name | json | safe }},"icon":{{ h.icon | json | safe }},"badge":{{ h.badge | json | safe }},"desc":{{ h.desc | json | safe }},"usage":{{ h.usage | json | safe }},"target":{{ h.target | json | safe }},"storage":{{ h.storage | json | safe }},"specs":{{ h.specs | json | safe }},"smartstore":{{ (h.smartstore or site.smartstore) | track(h.id) | json | safe }},"coupang":{{ (h.coupang or site.coupang) | json | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]
+</script>

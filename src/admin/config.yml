@@ -1,0 +1,101 @@
+# 맨발의농부 관리자(/admin) 설정
+backend:
+  name: github
+  repo: GITHUB_OWNER/manbalfarmer   # ← GitHub 저장소를 만든 뒤 실제 주소로 바뀝니다
+  branch: main
+  commit_messages:
+    create: "소식 추가: {{slug}}"
+    update: "수정: {{slug}}"
+    delete: "삭제: {{slug}}"
+    uploadMedia: "사진 업로드: {{path}}"
+    deleteMedia: "사진 삭제: {{path}}"
+
+locale: ko
+site_url: https://manbalfarmer.netlify.app
+display_url: https://manbalfarmer.netlify.app
+media_folder: src/assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: news
+    label: 농장 소식
+    label_singular: 소식
+    description: 홈페이지 '농장 소식'에 올라가는 글입니다. 저장하면 1~2분 뒤 홈페이지에 반영됩니다.
+    folder: src/news/posts
+    extension: md
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    sortable_fields: [date, title]
+    summary: "{{date}} · {{title}}"
+    fields:
+      - { label: 제목, name: title, widget: string, hint: "고객이 검색할 만한 단어를 넣어 주세요. 예) 모히또 애플민트 보관법" }
+      - { label: 날짜, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - label: 분류
+        name: category
+        widget: select
+        options: ["수확·출고 소식", "허브 활용팁", "농장 이야기"]
+      - { label: 요약(목록에 보이는 1~2문장), name: summary, widget: text }
+      - label: 연결할 허브(글 아래 구매 버튼)
+        name: herb
+        widget: select
+        options:
+          - { label: "로즈마리", value: "rosemary" }
+          - { label: "애플민트 (음료용)", value: "applemint-drink" }
+          - { label: "애플민트 (데코용)", value: "applemint-deco" }
+          - { label: "스피아민트", value: "spearmint" }
+          - { label: "커먼타임", value: "common-thyme" }
+          - { label: "레몬타임", value: "lemon-thyme" }
+          - { label: "학자스민", value: "jasminum-polyanthum" }
+          - { label: "캣닢", value: "catnip" }
+          - { label: "스머지스틱", value: "smudge-stick" }
+      - { label: 대표 사진, name: thumbnail, widget: image, required: false }
+      - { label: 본문, name: body, widget: markdown }
+
+  - name: settings
+    label: 홈페이지 설정
+    editor: { preview: false }
+    files:
+      - name: banner
+        label: 상단 배너(시즌 안내)
+        file: src/_data/banner.json
+        fields:
+          - { label: 배너 보이기, name: enabled, widget: boolean }
+          - { label: 작은 라벨, name: label, widget: string, required: false, hint: "예) 12월 시즌" }
+          - { label: 제목, name: title, widget: string }
+          - { label: 설명, name: text, widget: text, required: false }
+          - { label: 버튼 글자, name: linkText, widget: string, required: false }
+          - { label: 버튼 연결 주소, name: link, widget: string, required: false, hint: "예) /news/christmas-cake-deco-herbs/ 또는 /herbs/rosemary/" }
+      - name: herbs
+        label: 허브 9종 정보
+        file: src/_data/herbs.json
+        fields:
+          - label: 허브 목록
+            name: items
+            widget: list
+            allow_add: false
+            summary: "{{fields.icon}} {{fields.name}}"
+            fields:
+              - { label: "아이디(바꾸지 마세요)", name: id, widget: string }
+              - { label: 이름, name: name, widget: string }
+              - { label: 한 줄 소개, name: subtitle, widget: string }
+              - { label: 분류, name: categories, widget: select, multiple: true, options: ["데코용", "음료용", "반려동물용", "스머지스틱"] }
+              - { label: 배지, name: badge, widget: string }
+              - { label: 아이콘(이모지), name: icon, widget: string }
+              - { label: 포장 단위, name: specs, widget: list, field: { label: 단위, name: spec, widget: string } }
+              - { label: 스마트스토어 상품 주소, name: smartstore, widget: string }
+              - { label: 쿠팡 상품 주소, name: coupang, widget: string, required: false }
+              - { label: 설명, name: desc, widget: text }
+              - { label: 추천 활용, name: usage, widget: string }
+              - { label: 추천 고객, name: target, widget: string }
+              - { label: 보관 방법, name: storage, widget: string }
+      - name: faqs
+        label: 자주 묻는 질문
+        file: src/_data/faqs.json
+        fields:
+          - label: 질문 목록
+            name: items
+            widget: list
+            summary: "{{fields.q}}"
+            fields:
+              - { label: 질문, name: q, widget: string }
+              - { label: 답변, name: a, widget: text }
