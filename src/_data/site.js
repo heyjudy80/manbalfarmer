@@ -1,6 +1,6 @@
 // 사이트 기본 정보. 주소(url)는 Netlify가 연결된 도메인으로 자동 설정합니다.
 module.exports = {
-  url: (process.env.URL || "http://localhost:8080").replace(/\/$/, ""),
+  url: (process.env.URL || "https://manbal-farmer.com").replace(/\/$/, ""),
   name: "맨발의농부",
   title: "맨발의농부 | 당일 수확 · 무농약 인증 생허브 (카페·베이커리·학교 실습용)",
   description: "평일 낮 12시까지 주문하면 당일 수확·당일 발송. 무농약 인증 생허브 전문 맨발의농부의 로즈마리, 음료용·데코용 애플민트, 스피아민트, 커먼타임, 레몬타임, 학자스민, 캣닢, 스머지스틱.",

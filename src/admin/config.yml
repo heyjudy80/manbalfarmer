@@ -1,7 +1,7 @@
 # 맨발의농부 관리자(/admin) 설정
 backend:
   name: github
-  repo: GITHUB_OWNER/manbalfarmer   # ← GitHub 저장소를 만든 뒤 실제 주소로 바뀝니다
+  repo: heyjudy80/manbalfarmer
   branch: main
   commit_messages:
     create: "소식 추가: {{slug}}"
@@ -11,8 +11,8 @@ backend:
     deleteMedia: "사진 삭제: {{path}}"
 
 locale: ko
-site_url: https://manbalfarmer.netlify.app
-display_url: https://manbalfarmer.netlify.app
+site_url: https://manbal-farmer.com
+display_url: https://manbal-farmer.com
 media_folder: src/assets/uploads
 public_folder: /assets/uploads
 
