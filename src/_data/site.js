@@ -19,6 +19,6 @@ module.exports = {
     issuer: "(주)한국유기농인증원"
   },
   // 검색엔진 소유 확인 코드 (도메인 연결 후 입력)
-  naverVerification: "",
-  googleVerification: ""
+  naverVerification: "a13eaa58b2eb4262808703639d5e54e37842de67",
+  googleVerification: "XFLvzrQp4dWA1wovxsIxnc1aUCj2HgUrPMnAnwIoJgw"
 };
