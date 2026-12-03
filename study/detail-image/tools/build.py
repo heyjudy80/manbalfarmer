@@ -20,8 +20,9 @@ def storage(boxes, days=True, warn=True):
             f'    <div class="keep" style="grid-template-columns:{cols}">{"".join(boxes)}</div>\n'
             + ('    <div class="warn">냉동 보관은 안 돼요!</div>\n' if warn else '') + '  </div>\n')
 
-SMUDGE = ('  <div class="card">\n    <div class="q"><b>5</b>보관은 어떻게 하나요?</div>\n'
-          '    <p class="a">스머지스틱은 <strong>일부러 말려서 사용하는 제품</strong>이라<br>특별한 보관 방법이 필요하지 않아요.</p>\n  </div>\n')
+SMUDGE = ('  <div class="card">\n    <div class="q"><b>5</b>받으면 어떻게 쓰나요?</div>\n'
+          '    <p class="a">맨발의농부 스머지스틱은 <strong>말리지 않은 생잎으로 만들어</strong> 보내 드려요.<br>'
+          '받으신 뒤 <strong>그대로 쓰셔도 되고, 말려서 쓰셔도 돼요.</strong></p>\n  </div>\n')
 
 def renum(card, k):
     return re.sub(r'<b>\d</b>', f'<b>{k}</b>', card, count=1)
@@ -34,8 +35,8 @@ V = {
  'faq-mint':     [c[1], c[2], c[3], c[4], storage([MINT.format(t='애플민트 · 스피아민트')]), c[6]],
  'faq-catnip':   [c[1], c[2], c[3], c[4], storage([MINT.format(t='캣닢')]), c[6], c[7]],
  'faq-rosemary-thyme': [c[1], c[2], c[3], c[4], storage([RT.format(t='로즈마리 · 커먼타임 · 레몬타임')]), c[6]],
- 'faq-jasmine':  [c[1], c[2], c[3], c[4], storage([JAS.format(t='학자스민')], days=False, warn=False), c[6]],
- 'faq-smudge':   [c[2], c[3], SMUDGE, c[6]],
+ 'faq-jasmine':  [c[1], c[2], c[3], c[4], storage([JAS.format(t='학자스민')]), c[6]],
+ 'faq-smudge':   [c[1], c[2], c[3], c[4], SMUDGE, c[6]],
 }
 for name, parts in V.items():
     (base/f'{name}.html').write_text(page(parts), encoding='utf-8')
