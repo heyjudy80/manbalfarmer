@@ -18,7 +18,7 @@ body { background-color: #FAF8F3; color: #1F2924; font-family: "Noto Sans KR", I
 details[open] .faq-icon { transform: rotate(45deg); }
 
 @layer components {
-  .filter-btn, .news-filter-btn { @apply border border-line bg-white text-forest hover:bg-sand; }
+  .filter-btn, .news-filter-btn { @apply min-h-[44px] border border-line bg-white text-forest hover:bg-sand; }
   .filter-btn.is-active, .news-filter-btn.is-active { @apply border-forest bg-forest text-cream hover:bg-forest; }
   .guide-tab { @apply border border-line bg-white text-forest hover:bg-sand; }
   .guide-tab.is-active { @apply border-forest bg-forest text-cream hover:bg-forest; }
