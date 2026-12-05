@@ -34,9 +34,9 @@ layout: base.njk
     <div class="mt-2 flex flex-wrap items-center justify-between gap-3">
       <a href="/herbs/{{ linkedHerb.id }}/" class="text-base font-bold text-forest hover:text-sage">{{ linkedHerb.icon }} {{ linkedHerb.name }} <span class="text-xs font-medium text-earth">({{ linkedHerb.specs | join(' · ') }})</span></a>
       <div class="flex gap-2">
-        <a href="{{ (linkedHerb.smartstore or site.smartstore) | track('news-' + page.fileSlug) }}" data-track="store" data-channel="smartstore" data-herb="{{ linkedHerb.id }}" target="_blank" rel="noopener" class="rounded-full bg-forest px-4 py-2 text-xs font-semibold text-cream transition hover:bg-moss">스마트스토어 구매 →</a>
+        <a href="{{ (linkedHerb.smartstore or site.smartstore) | track('news-' + page.fileSlug) }}" data-track="store" data-channel="smartstore" data-herb="{{ linkedHerb.id }}" target="_blank" rel="noopener" class="rounded-full bg-forest px-4 py-2 text-xs font-semibold text-cream transition hover:bg-moss">스마트스토어 구매</a>
         {%- if linkedHerb.coupang or site.coupang %}
-        <a href="{{ linkedHerb.coupang or site.coupang }}" data-track="store" data-channel="coupang" data-herb="{{ linkedHerb.id }}" target="_blank" rel="noopener" class="rounded-full border border-forest/25 bg-white px-4 py-2 text-xs font-semibold text-forest">쿠팡 →</a>
+        <a href="{{ linkedHerb.coupang or site.coupang }}" data-track="store" data-channel="coupang" data-herb="{{ linkedHerb.id }}" target="_blank" rel="noopener" class="rounded-full border border-forest/25 bg-white px-4 py-2 text-xs font-semibold text-forest">쿠팡</a>
         {%- endif %}
       </div>
     </div>

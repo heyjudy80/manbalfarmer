@@ -31,9 +31,9 @@ eleventyComputed:
   </dl>
 
   <div class="mt-6 flex flex-wrap gap-3">
-    <a href="{{ (herb.smartstore or site.smartstore) | track(herb.id) }}" data-track="store" data-channel="smartstore" data-herb="{{ herb.id }}" target="_blank" rel="noopener" class="flex-1 rounded-full bg-forest px-6 py-3 text-center text-sm font-semibold text-cream transition hover:bg-moss">스마트스토어에서 구매 →</a>
+    <a href="{{ (herb.smartstore or site.smartstore) | track(herb.id) }}" data-track="store" data-channel="smartstore" data-herb="{{ herb.id }}" target="_blank" rel="noopener" class="flex-1 rounded-full bg-forest px-6 py-3 text-center text-sm font-semibold text-cream transition hover:bg-moss">스마트스토어에서 구매</a>
     {%- if herb.coupang or site.coupang %}
-    <a href="{{ herb.coupang or site.coupang }}" data-track="store" data-channel="coupang" data-herb="{{ herb.id }}" target="_blank" rel="noopener" class="flex-1 rounded-full border border-forest/25 bg-white px-6 py-3 text-center text-sm font-semibold text-forest transition hover:bg-sand">쿠팡에서 구매 →</a>
+    <a href="{{ herb.coupang or site.coupang }}" data-track="store" data-channel="coupang" data-herb="{{ herb.id }}" target="_blank" rel="noopener" class="flex-1 rounded-full border border-forest/25 bg-white px-6 py-3 text-center text-sm font-semibold text-forest transition hover:bg-sand">쿠팡에서 구매</a>
     {%- endif %}
     <button type="button" data-open="quoteModal" class="rounded-full border border-line px-5 py-3 text-sm font-semibold text-forest hover:bg-sand">대량 문의</button>
   </div>

@@ -103,8 +103,8 @@
           : "flex-1 rounded-full border border-forest/25 bg-sand px-4 py-2.5 text-center text-sm font-semibold text-forest hover:bg-forest hover:text-cream transition";
         box.appendChild(a);
       };
-      mk(h.smartstore, "스마트스토어 구매 →", "smartstore", true);
-      if (h.coupang) mk(h.coupang, "쿠팡 구매 →", "coupang", false);
+      mk(h.smartstore, "스마트스토어 구매", "smartstore", true);
+      if (h.coupang) mk(h.coupang, "쿠팡 구매", "coupang", false);
       track("herb_view", { herb: h.id });
       openModal("herbModal");
     });

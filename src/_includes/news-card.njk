@@ -13,6 +13,6 @@
   </a>
   <div class="mt-4 flex items-center justify-between border-t border-line/70 pt-3 text-xs">
     <a href="{{ post.url }}" class="font-semibold text-forest/70 hover:text-forest">읽어보기</a>
-    <a href="{{ (linkedHerb.smartstore or site.smartstore) | track('news-' + post.fileSlug) }}" data-track="store" data-channel="smartstore" data-herb="{{ linkedHerb.id }}" target="_blank" rel="noopener" class="font-semibold text-sage hover:text-forest">{{ linkedHerb.name }} 구매하기 →</a>
+    <a href="{{ (linkedHerb.smartstore or site.smartstore) | track('news-' + post.fileSlug) }}" data-track="store" data-channel="smartstore" data-herb="{{ linkedHerb.id }}" target="_blank" rel="noopener" class="font-semibold text-sage hover:text-forest">{{ linkedHerb.name }} 구매하기</a>
   </div>
 </article>
