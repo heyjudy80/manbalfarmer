@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>MENU</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=block" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root{
+    --ink:#2b2622; --soft:#7a6f66; --green:#3f5a46; --brown:#8a5a3b; --line:#d9cfc3; --paper:#fbf8f3;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:210mm;height:297mm}
+  body{font-family:'Noto Sans KR',sans-serif;color:var(--ink);background:#fff;
+       -webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{width:210mm;height:297mm;padding:11mm;}
+  .frame{height:100%;background:var(--paper);border:1.2px solid var(--ink);position:relative;padding:15mm 14mm 11mm;}
+  .frame::after{content:"";position:absolute;inset:2.2mm;border:.5px solid var(--ink);pointer-events:none}
+
+  header{text-align:center;margin-bottom:11mm}
+  .eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;color:var(--brown);letter-spacing:.06em}
+  h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:64px;letter-spacing:.32em;line-height:1;margin:2mm 0 3mm .32em}
+  .orn{display:flex;align-items:center;justify-content:center;gap:4mm;color:var(--brown)}
+  .orn span{display:block;width:26mm;height:.6px;background:var(--brown)}
+  .note{font-size:10.5px;color:var(--soft);margin-top:3mm;letter-spacing:.04em}
+
+  .cols{display:grid;grid-template-columns:1fr 1fr;column-gap:11mm;position:relative}
+  .cols::before{content:"";position:absolute;left:50%;top:2mm;bottom:2mm;width:.6px;background:var(--line)}
+
+  section{margin-bottom:10mm}
+  .sh{display:flex;align-items:baseline;gap:3mm;margin-bottom:3.2mm;padding-bottom:2mm;border-bottom:1.4px solid var(--ink)}
+  .sh h2{font-family:'Gowun Batang',serif;font-weight:700;font-size:21px;letter-spacing:.05em}
+  .sh .en{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;color:var(--brown)}
+  .sh .tag{margin-left:auto;font-size:9.5px;font-weight:500;letter-spacing:.12em;color:var(--green);border:1px solid var(--green);border-radius:20px;padding:.6mm 2.4mm}
+  .sh .tag.hot{color:#b4532f;border-color:#b4532f}
+
+  ul{list-style:none}
+  li{display:flex;align-items:baseline;font-size:15.5px;padding:2.15mm 0}
+  li .n{font-weight:500;white-space:nowrap}
+  li .n small{font-size:10.5px;color:var(--soft);font-weight:400;margin-left:1.4mm}
+  li .dots{flex:1;border-bottom:1.2px dotted #b9ada0;margin:0 2.4mm;transform:translateY(-3px)}
+  li .p{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:19px;min-width:8mm;text-align:right;font-variant-numeric:lining-nums}
+  .gap{height:2.6mm}
+  .sub{font-size:10.5px;color:var(--soft);margin:-1mm 0 1.6mm;letter-spacing:.03em}
+
+  footer{position:absolute;left:0;right:0;bottom:9mm;text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:var(--soft);letter-spacing:.08em}
+</style>
+</head>
+<body>
+<div class="page"><div class="frame">
+  <header>
+    <div class="eyebrow">Coffee &amp; Beverage</div>
+    <h1>MENU</h1>
+    <div class="orn"><span></span>
+      <svg width="16" height="20" viewBox="0 0 16 20"><ellipse cx="8" cy="10" rx="6.2" ry="8.6" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 1.6 C4.6 6 11.4 14 8 18.4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+    <span></span></div>
+    <div class="note">가격 단위 : 천 원 &nbsp;·&nbsp; 커피는 HOT / ICE 동일 가격</div>
+  </header>
+
+  <div class="cols">
+    <div>
+      <section>
+        <div class="sh"><h2>커피</h2><span class="en">Coffee</span><span class="tag">HOT · ICE</span></div>
+        <ul>
+          <li><span class="n">아메리카노</span><span class="dots"></span><span class="p">3.5</span></li>
+          <li><span class="n">헤이즐넛 아메리카노</span><span class="dots"></span><span class="p">4.0</span></li>
+          <li><span class="n">바닐라 아메리카노</span><span class="dots"></span><span class="p">4.0</span></li>
+          <div class="gap"></div>
+          <li><span class="n">카페라떼</span><span class="dots"></span><span class="p">4.5</span></li>
+          <li><span class="n">카푸치노</span><span class="dots"></span><span class="p">4.5</span></li>
+          <li><span class="n">바닐라라떼</span><span class="dots"></span><span class="p">4.5</span></li>
+          <li><span class="n">헤이즐넛라떼</span><span class="dots"></span><span class="p">4.5</span></li>
+          <div class="gap"></div>
+          <li><span class="n">카페모카</span><span class="dots"></span><span class="p">5.0</span></li>
+          <li><span class="n">카라멜마끼아또</span><span class="dots"></span><span class="p">5.0</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <div class="sh"><h2>라떼</h2><span class="en">Non-Coffee Latte</span></div>
+        <ul>
+          <li><span class="n">초코라떼</span><span class="dots"></span><span class="p">4.5</span></li>
+          <li><span class="n">곡물라떼</span><span class="dots"></span><span class="p">5.0</span></li>
+          <li><span class="n">녹차라떼</span><span class="dots"></span><span class="p">5.0</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <div>
+      <section>
+        <div class="sh"><h2>에이드</h2><span class="en">Ade</span><span class="tag">ICE</span></div>
+        <ul>
+          <li><span class="n">청포도 에이드</span><span class="dots"></span><span class="p">4.5</span></li>
+          <li><span class="n">레몬 에이드</span><span class="dots"></span><span class="p">4.5</span></li>
+          <li><span class="n">자몽 에이드</span><span class="dots"></span><span class="p">4.5</span></li>
+          <li><span class="n">문경 오미자 에이드</span><span class="dots"></span><span class="p">5.0</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <div class="sh"><h2>프라페</h2><span class="en">Frappé</span><span class="tag">ICE</span></div>
+        <ul>
+          <li><span class="n">딸기 프라페</span><span class="dots"></span><span class="p">5.0</span></li>
+          <li><span class="n">망고 프라페</span><span class="dots"></span><span class="p">5.0</span></li>
+          <li><span class="n">블루베리 프라페</span><span class="dots"></span><span class="p">5.0</span></li>
+          <li><span class="n">바닐라 프라페</span><span class="dots"></span><span class="p">5.0</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <div class="sh"><h2>따뜻한 음료</h2><span class="en">Tea &amp; Hot</span><span class="tag hot">HOT</span></div>
+        <ul>
+          <li><span class="n">제주 레몬 · 한라봉 티</span><span class="dots"></span><span class="p">5.0</span></li>
+          <li><span class="n">레몬 · 생강 · 레몬생강 티</span><span class="dots"></span><span class="p">4.5</span></li>
+          <li><span class="n">문경 오미자 티</span><span class="dots"></span><span class="p">5.0</span></li>
+          <li><span class="n">핫초코</span><span class="dots"></span><span class="p">5.0</span></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+
+  <footer>Thank you &nbsp;·&nbsp; Have a lovely day</footer>
+</div></div>
+</body>
+</html>
