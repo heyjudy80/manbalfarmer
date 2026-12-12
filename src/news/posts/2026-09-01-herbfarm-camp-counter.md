@@ -5,6 +5,7 @@ category: 농장 이야기
 summary: 많은 일을 했는데 또 많은 일이 남았어요. 허브팜&캠프 공간이 조금씩 완성되어 가고 있어요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-09-01-n71-1.webp
+fromInstagram: true
 ---
 많은 일을 했는데, 또 많은 일이 남았다는 무시무시한 이야기... 끝은 언젠가 나겠죠! 지지 말자!
 

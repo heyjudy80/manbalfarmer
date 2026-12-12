@@ -5,6 +5,7 @@ category: 농장 이야기
 summary: 가을이 물든 농장에서 외벽과 내장 공사만 남겨 두고 12월 준공을 목표로 달리고 있어요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-11-11-n51-1.webp
+fromInstagram: true
 ---
 가을이 많이 물들었어요! 이리저리 허둥지둥하다 보니 이제 **외벽과 내장**만 남았어요. 할 일은 태산이지만, **12월 건물 준공**을 목표로 달리는 중이에요.
 

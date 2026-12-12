@@ -5,10 +5,10 @@ category: 수확·출고 소식
 summary: 허브를 조금씩만 필요로 하시는 분들을 위해 레몬타임, 애플민트에 꽃을 더한 미니 세트를 구성했습니다.
 herb: lemon-thyme
 thumbnail: /assets/uploads/insta-2025-04-09-1.webp
+fromInstagram: true
+instagram: https://www.instagram.com/reel/DINSUULSuBg/
 ---
 허브를 **조금씩만** 쓰시는 분들을 위해 **허브 미니 세트**를 구성했어요. 레몬타임과 애플민트에 봄꽃을 함께 담았습니다.
-
-[인스타그램에서 영상 보기](https://www.instagram.com/reel/DINSUULSuBg/)
 
 ### 미니 세트, 이렇게 쓰면 좋아요
 - **음료**: 애플민트는 에이드나 모히토, 레몬타임은 탄산수나 아이스티에 한 줄기씩 넣어 보세요.

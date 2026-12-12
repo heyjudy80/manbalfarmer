@@ -5,10 +5,10 @@ category: 허브 활용팁
 summary: 바비큐와 환상의 궁합인 로즈마리. 고기와 채소를 향긋하게 만드는 허브 마리네이드 방법을 소개합니다.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-04-20-1.webp
+fromInstagram: true
+instagram: https://www.instagram.com/reel/DIrD8vUSJpH/
 ---
 바비큐는 사랑입니다! 그리고 바비큐와 **환상의 궁합**은 향기 나는 **로즈마리**예요. 생로즈마리로 허브 마리네이드를 해 보세요.
-
-[인스타그램에서 영상 보기](https://www.instagram.com/reel/DIrD8vUSJpH/)
 
 ### 로즈마리 마리네이드 기본
 1. 생로즈마리 잎을 줄기에서 훑어 잘게 다져요. 줄기째 고기 위에 올려도 좋아요.

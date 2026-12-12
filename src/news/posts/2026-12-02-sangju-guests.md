@@ -5,10 +5,10 @@ category: 허브버킷 체험
 summary: 경북 상주에서 오신 손님들과 스머지스틱 만들기, 허브 족욕을 함께했어요.
 herb: smudge-stick
 thumbnail: /assets/uploads/insta-2026-12-02-n84-1.webp
+fromInstagram: true
+instagram: https://www.instagram.com/reel/DgcccjcARnC/
 ---
 멀리 **경북 상주**에서 허브버킷을 찾아 주셨어요. 먼 길 오신 귀한 손님들을 위해 정성껏 준비한 허브 프로그램을 함께했어요.
-
-[인스타그램에서 영상 보기](https://www.instagram.com/reel/DgcccjcARnC/)
 
 직접 수확한 허브로 나만의 **스머지스틱**을 만들고, 따뜻한 **허브 족욕**으로 긴 이동 시간의 피로를 풀며 온전한 쉼을 누렸어요. 양손 가득 허브 다발을 들고 돌아가시는 모습에 저희도 큰 보람을 느꼈답니다. 오늘의 허브 향기가 일상에 오래 남기를 바라요.
 

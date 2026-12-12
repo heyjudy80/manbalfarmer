@@ -5,6 +5,7 @@ category: 농장 이야기
 summary: 꽃 보기 좋은 요즘, 붉은 세이지와 분홍 제라늄이 활짝 피었습니다.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-05-30-n26-1.webp
+fromInstagram: true
 ---
 꽃 보기 좋은 요즘이에요! 붉은 **세이지**와 분홍빛 **제라늄**이 활짝 피었어요.
 

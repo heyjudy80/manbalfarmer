@@ -5,6 +5,7 @@ category: 농장 이야기
 summary: 오늘은 수확가위 대신 글루건을 잡고 이끼 거울을 만들었습니다. 자연을 손으로 담는 일은 그 자체로 힐링이에요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-04-18-1.webp
+fromInstagram: true
 ---
 오늘은 수확가위 대신 글루건을 잡아 봤어요. **보타미 플랜테리어** 수업에서 이끼와 나뭇가지로 **이끼 거울**을 만들었습니다.
 

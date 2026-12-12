@@ -5,10 +5,10 @@ category: 농장 이야기
 summary: 모종 5개로 시작한 그린라이트 억새가 사람 키만큼 자라 이제는 기계의 힘을 빌려 정리합니다. 봄 정원 관리 이야기예요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-03-28-1.webp
+fromInstagram: true
+instagram: https://www.instagram.com/reel/DHurIU6yVL_/
 ---
 정원 관리는 적당한 날에 맞춰 시작하는 게 중요해요. 모종 다섯 개로 시작한 **그린라이트 억새**가 이제는 사람 키만큼 자라서, 손으로는 감당이 안 돼 기계의 힘을 빌려 정리했습니다.
-
-[인스타그램에서 영상 보기](https://www.instagram.com/reel/DHurIU6yVL_/)
 
 ### 억새·그라스류 봄 정리 요령
 - **시기**: 새순이 올라오기 직전인 3월 하순 무렵에 묵은 줄기를 잘라 주면 좋아요. 너무 늦으면 새순까지 잘릴 수 있어요.

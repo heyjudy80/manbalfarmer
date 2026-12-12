@@ -5,6 +5,7 @@ category: 농장 이야기
 summary: 폭염이 이어지는 한여름, 농장은 풀과의 전쟁 중입니다.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-07-26-n36-1.webp
+fromInstagram: true
 ---
 폭염이 계속되고 있어요. 농장은 지금 **풀과의 전쟁** 중이에요. 씨를 말려야 한다는 집념으로 더위와 싸우고 있답니다. 다음 주에는 비 소식이 있으니 기온이 좀 내려가려나요?
 

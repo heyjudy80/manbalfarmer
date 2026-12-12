@@ -5,6 +5,7 @@ category: 허브 활용팁
 summary: 정성으로 키운 로즈마리를 직접 증류해 맑은 로즈마리 워터를 얻었습니다.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-07-29-n70-1.webp
+fromInstagram: true
 ---
 정성으로 키운 **로즈마리를 직접 증류**했어요. 기나긴 기다림 끝에 얻은 맑은 **로즈마리 워터**예요. 로즈마리 특유의 맑고 시원한 향이 그대로 담겼어요.
 

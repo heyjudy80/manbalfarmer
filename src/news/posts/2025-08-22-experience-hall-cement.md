@@ -5,6 +5,7 @@ category: 허브버킷 체험
 summary: 체험장 앞까지 시멘트를 깔았어요. 더위에 갈라지지 말라고 물을 뿌려 주는 중이에요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-08-22-n40-1.webp
+fromInstagram: true
 ---
 **체험장 앞**까지 깔끔하게 시멘트를 깔았어요. 이 더위에 갈라지지 말라고 물을 뿌리고 있는데... 햇볕이 강해서 조금 갈라졌어요.
 

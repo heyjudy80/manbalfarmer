@@ -5,10 +5,10 @@ category: 농장 이야기
 summary: 땅에 심었던 로즈마리를 화분으로 옮기느라 고생이 많았지만, 봄기운을 받아 다시 풍성하게 자라고 있습니다.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-03-20-1.webp
+fromInstagram: true
+instagram: https://www.instagram.com/reel/DHaEjgbSwXk/
 ---
 땅에서 키우던 로즈마리를 화분으로 옮겼어요. 옮기는 동안 몸도 마음도 고생이 많았지만, 요즘 봄기운을 받아 부쩍 기운을 차리고 풍성하게 크고 있습니다. 이 기운 그대로 잘 자라 주었으면 좋겠어요.
-
-[인스타그램에서 영상 보기](https://www.instagram.com/reel/DHaEjgbSwXk/)
 
 ### 로즈마리 화분 키우기 팁
 - **물 주기**: 겉흙이 완전히 말랐을 때 흠뻑 주세요. 로즈마리는 과습에 약해서 물을 자주 주면 뿌리가 상해요.

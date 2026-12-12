@@ -5,6 +5,7 @@ category: 허브버킷 체험
 summary: 공주생명고 치유농업학과 학생들이 허브티 시음, 허브 수확, 포푸리 만들기를 체험했어요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-10-21-n75-1.webp
+fromInstagram: true
 ---
 **공주생명고 치유농업학과** 학생들이 다녀갔어요. 하늘이 예뻤던 하루였답니다.
 

@@ -5,10 +5,10 @@ category: 수확·출고 소식
 summary: 레몬타임은 자라는 모양을 따라 둥글게 잘라 수확합니다. 레몬 향을 가득 담아 보내 드려요.
 herb: lemon-thyme
 thumbnail: /assets/uploads/insta-2025-04-10-1.webp
+fromInstagram: true
+instagram: https://www.instagram.com/reel/DIP9Q9wyyyn/
 ---
 레몬타임을 수확할 때는 **자라는 모양(수형)대로 둥글게** 잘라 줍니다. 이렇게 다듬어 주면 포기가 고르게 다시 자라고, 다음 수확도 풍성해져요. 레몬 향을 가득 담아 보내 드립니다.
-
-[인스타그램에서 영상 보기](https://www.instagram.com/reel/DIP9Q9wyyyn/)
 
 ### 집에서 타임 키울 때 자르는 법
 - 줄기 끝에서 1/3 정도만 잘라 주세요. 너무 깊게 자르면 나무처럼 굳은 줄기에서 새순이 잘 나오지 않아요.

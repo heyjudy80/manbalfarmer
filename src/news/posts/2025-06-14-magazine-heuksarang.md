@@ -5,6 +5,7 @@ category: 농장 이야기
 summary: 한국농어촌공사 소식지 「흙사랑 물사랑」에 맨발의농부 가족 이야기가 실렸습니다.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-06-14-n29-1.webp
+fromInstagram: true
 ---
 한국농어촌공사 소식지 **「흙사랑 물사랑」**에 저희 가족 이야기가 실렸어요.
 

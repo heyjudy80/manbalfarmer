@@ -5,6 +5,7 @@ category: 수확·출고 소식
 summary: 한여름 스피아민트는 잘라 내고 다시 자라기를 반복하고 있어요.
 herb: spearmint
 thumbnail: /assets/uploads/insta-2025-08-16-n39-1.webp
+fromInstagram: true
 ---
 스피아민트가 무섭게 자라고 있어요. 잘라 내면 다시 자라고, 또 잘라 내기를 반복하는 중이에요. 휴일에도 틈날 때마다 눈에 보이는 일거리가 참 많답니다.
 

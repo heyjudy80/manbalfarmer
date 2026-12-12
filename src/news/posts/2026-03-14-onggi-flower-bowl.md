@@ -5,6 +5,7 @@ category: 농장 이야기
 summary: 예산 전통 옹기 밥그릇에 밥 대신 화사한 봄꽃을 가득 담아 봤어요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-03-14-n61-1.webp
+fromInstagram: true
 ---
 밥그릇을 보면 어떤 생각이 드세요? 마음이 몽글몽글해지고 포근해져요. "밥 먹고 힘내라"는 말처럼요.
 

@@ -5,10 +5,10 @@ category: 농장 이야기
 summary: 4년 차를 앞둔 캠핑형 농어촌 민박 파파홈예산이 허브버킷에 집중하기 위해 운영을 마쳤습니다.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-01-09-n57-1.webp
+fromInstagram: true
+instagram: https://www.instagram.com/reel/DTSkprXAcTG/
 ---
 파파홈예산이 4년 차에 접어들 시점이었어요. 2026년을 새롭게 시작하려 했지만, 현실적인 문제와 몸이 하나인 관계로 **집중할 부분에 먼저 집중하자**고 결정했어요. 그래서 숙박업은 쉬기로 했습니다.
-
-[인스타그램에서 영상 보기](https://www.instagram.com/reel/DTSkprXAcTG/)
 
 아쉽기도 하지만, 그동안 고생했다고 토닥여 주고 싶어요. 파파홈예산에서의 경험은 지금의 **허브버킷**으로 이어지고 있어요. 더 나은 모습으로 다시 찾아오겠습니다.
 

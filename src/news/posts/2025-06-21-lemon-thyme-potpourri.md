@@ -5,6 +5,7 @@ category: 허브 활용팁
 summary: 레몬타임 꽃대가 올라와 만개했어요. 향이 가장 좋은 이때, 버리기 아까운 줄기로 포푸리를 만들었습니다.
 herb: lemon-thyme
 thumbnail: /assets/uploads/insta-2025-06-21-n30-1.webp
+fromInstagram: true
 ---
 **레몬타임** 꽃대가 올라와 활짝 피었어요. 꽃이 피지 않은 타임을 골라 수확하느라 손이 엄청 많이 가는 요즘이에요.
 

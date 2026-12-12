@@ -5,6 +5,7 @@ category: 농장 이야기
 summary: 벌써 2026년의 봄. 화단에 꽃과 허브 모종을 심으며 봄맞이를 했어요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-02-25-n59-1.webp
+fromInstagram: true
 ---
 마음에도 봄을 심었어요. 벌써 2026년의 봄이라니, 시간이 참 빠르게 흘러가요.
 

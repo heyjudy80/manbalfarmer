@@ -5,6 +5,7 @@ category: 농장 이야기
 summary: 작년 가을에 심어 겨울을 난 타임이 한아름 풍성해지고, 어김없이 꽃이 피기 시작했습니다.
 herb: common-thyme
 thumbnail: /assets/uploads/insta-2025-05-02-1.webp
+fromInstagram: true
 ---
 작년 가을부터 심어 겨울을 난 타임이 이제 **한아름 가득** 풍성해졌어요. 초록초록한 타임을 보며 흐뭇하다가도, "꽃은 제발 늦게 피어 다오!" 하는 바람이 있었지만... 어김없이 꽃이 피어났습니다.
 

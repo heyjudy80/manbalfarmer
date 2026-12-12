@@ -5,6 +5,7 @@ category: 허브 활용팁
 summary: 국내산 무농약 로즈마리를 말린 건 로즈마리를 준비하고 있습니다. 출시 전에 로즈마리 차 맛있게 우리는 법을 먼저 알려 드려요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-02-17-1.webp
+fromInstagram: true
 ---
 **국내산 무농약 로즈마리**를 정성껏 말린 건 로즈마리를 준비하고 있어요. 생잎으로 요리할 때와는 또 다른, 차로 마시는 로즈마리만의 색다른 향을 느껴 보실 수 있답니다.
 

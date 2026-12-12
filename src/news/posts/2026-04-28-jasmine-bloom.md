@@ -5,10 +5,10 @@ category: 농장 이야기
 summary: 분홍 꽃봉오리가 톡톡 터지며 하얀 꽃잎을 보여 주는 학자스민이 피었어요.
 herb: jasminum-polyanthum
 thumbnail: /assets/uploads/insta-2026-04-28-n63-1.webp
+fromInstagram: true
+instagram: https://www.instagram.com/reel/DXrQXFMB47Z/
 ---
 향기에 취하는 요즘이에요. 지금 꼭 봐야 하는 **학자스민** 개화! 분홍색 수줍은 꽃봉오리가 톡톡 터지며 눈부시게 하얀 꽃잎을 보여 주는 학자스민(Jasminum polyanthum)이에요.
-
-[인스타그램에서 영상 보기](https://www.instagram.com/reel/DXrQXFMB47Z/)
 
 바람결에 실려 오는 진한 향기에 기분까지 좋아지는 날이에요.
 

@@ -5,6 +5,7 @@ category: 농장 이야기
 summary: 보라색 꽃이 활짝 핀 모나라벤더. 여름 나방 피해를 이겨 내고 가을에 다시 모양을 되찾았어요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-10-18-n47-1.webp
+fromInstagram: true
 ---
 요즘 보라색 꽃이 활짝 피는 중이에요. **해피블루 모나라벤더**(Plectranthus 'Mona Lavender')예요.
 

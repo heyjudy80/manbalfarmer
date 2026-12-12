@@ -5,6 +5,7 @@ category: 허브 활용팁
 summary: 80g이 넘는 로즈마리 스머지스틱, 걸어 두고 말리면서 천천히 피워 보세요. 안전하게 사용하는 방법을 정리했습니다.
 herb: smudge-stick
 thumbnail: /assets/uploads/insta-2025-03-12-1.webp
+fromInstagram: true
 ---
 스머지 피우기 좋은 날이에요. 맨발의농부 **로즈마리 스머지스틱**은 **80g이 넘는** 넉넉한 크기로 만들었습니다. 인위적인 인공향 대신 자연 그대로의 허브 향으로 기분 좋은 하루를 보내 보세요.
 

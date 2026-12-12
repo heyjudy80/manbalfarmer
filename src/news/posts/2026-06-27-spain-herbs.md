@@ -5,6 +5,7 @@ category: 농장 이야기
 summary: 뜨거운 태양 아래 마른 땅에서도 진한 향을 내며 자라는 스페인의 허브들을 만나고 왔어요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-06-27-n68-1.webp
+fromInstagram: true
 ---
 스페인의 웅장하고 오래된 건축물도 멋졌지만, 제 눈길을 더 사로잡은 건 **허브**였어요. 뜨거운 태양 아래 바짝 마른 땅에서도 무심한 듯 진한 향기를 내뿜으며 자라는 **로즈마리와 타임**이 정말 건강했어요.
 

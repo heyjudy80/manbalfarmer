@@ -5,6 +5,7 @@ category: 허브 활용팁
 summary: 가을에 피는 감국과 국화로 꽃차를, 민트류 허브로 허브식초를 만들어 봤어요.
 herb: spearmint
 thumbnail: /assets/uploads/insta-2025-10-29-n48-1.webp
+fromInstagram: true
 ---
 가을에 피는 꽃으로 **꽃차**를 만들었어요. **감국차와 국화차**, 비슷하지만 다른 두 꽃이에요. 민트류 허브만 넣어 **허브식초**도 만들어 봤답니다.
 

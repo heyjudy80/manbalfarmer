@@ -5,10 +5,10 @@ category: 농장 이야기
 summary: 야외 화분에 점적 관수를 설치했습니다. 점적 관수가 허브 키우기에 좋은 이유를 소개해요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-04-01-1.webp
+fromInstagram: true
+instagram: https://www.instagram.com/reel/DH4t6TaSric/
 ---
 야외 화분에 **점적 관수**를 설치하는 날이었어요. 줄지어 놓인 화분 하나하나에 물이 나오는 관을 연결하는 작업입니다. 오늘도 좋은 하루!
-
-[인스타그램에서 영상 보기](https://www.instagram.com/reel/DH4t6TaSric/)
 
 ### 점적 관수가 허브에 좋은 이유
 - **뿌리에만 물을**: 잎이 젖지 않고 흙에만 물이 스며들어, 잎에 생기는 병을 줄일 수 있어요.

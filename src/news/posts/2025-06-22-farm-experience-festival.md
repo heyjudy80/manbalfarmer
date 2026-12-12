@@ -5,6 +5,7 @@ category: 허브버킷 체험
 summary: 처음으로 농촌체험 페스티벌에 허브버킷 부스로 참가했습니다.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-06-22-n31-1.webp
+fromInstagram: true
 ---
 처음으로 **농촌체험 페스티벌**에 참가했어요. 허브버킷 부스를 꾸며 허브와 소품을 소개했답니다.
 

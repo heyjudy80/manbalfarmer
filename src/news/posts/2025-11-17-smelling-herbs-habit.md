@@ -5,6 +5,7 @@ category: 허브 활용팁
 summary: 스피아민트 향이 안 난다는 리뷰를 보고, 매일 허브 향을 맡아 상태를 확인하는 습관이 생겼어요.
 herb: spearmint
 thumbnail: /assets/uploads/insta-2025-11-17-n52-1.webp
+fromInstagram: true
 ---
 언젠가 스토어 리뷰에서 **스피아민트 향이 안 난다**는 글을 봤어요. 당연히 나는 거 아닌가? 많은 생각이 들었어요.
 

@@ -5,6 +5,7 @@ category: 허브버킷 체험
 summary: 청년농업인 간담회에서 허브버킷의 스마트팜과 허브 재배지를 소개했습니다.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-09-10-n73-1.webp
+fromInstagram: true
 ---
 **청년농업인 간담회**가 허브버킷에서 열렸어요. 스마트팜과 허브 재배지를 둘러보시고, 허브 음료와 다과도 함께 나누었어요.
 

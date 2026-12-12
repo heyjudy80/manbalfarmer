@@ -29,6 +29,16 @@ layout: base.njk
     {{ content | safe }}
   </div>
 
+  {%- if fromInstagram %}
+  <a href="{{ instagram or site.instagram }}" target="_blank" rel="noopener" data-track="instagram" class="mt-8 flex items-center justify-between gap-3 rounded-2xl border border-line bg-white px-5 py-4 text-sm font-semibold text-forest transition hover:border-forest hover:bg-sand">
+    <span class="flex items-center gap-3">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      <span>{{ "인스타그램에서 원본 게시물 보기" if instagram else "맨발의농부 인스타그램 바로가기" }}</span>
+    </span>
+    <span aria-hidden="true">↗</span>
+  </a>
+  {%- endif %}
+
   <aside class="mt-10 rounded-2xl border border-line bg-cream p-5">
     <p class="text-xs font-semibold text-earth">이 글과 연결된 추천 허브</p>
     <div class="mt-2 flex flex-wrap items-center justify-between gap-3">

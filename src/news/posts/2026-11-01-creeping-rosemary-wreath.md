@@ -5,6 +5,7 @@ category: 허브버킷 체험
 summary: 부드럽게 뻗는 크리핑 로즈마리 줄기를 엮어 나만의 크리스마스 리스를 만들어요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-11-01-n79-1.webp
+fromInstagram: true
 ---
 줄기가 부드럽게 뻗어 나가는 **크리핑 로즈마리** 줄기를 엮어 나만의 **클래식 리스**를 만드는 시간을 가졌어요.
 

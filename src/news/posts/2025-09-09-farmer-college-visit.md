@@ -5,6 +5,7 @@ category: 허브버킷 체험
 summary: 충남농업기술센터 농업인대학 스마트팜학과에서 허브 농장을 찾아 주셨어요.
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-09-09-n43-1.webp
+fromInstagram: true
 ---
 **충남농업기술센터 농업인대학 스마트팜학과**에서 농장을 방문해 주셨어요. 날씨가 덥지 않아서 감사히 잘 진행되어 다행이었어요.
 
