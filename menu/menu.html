@@ -7,46 +7,49 @@
 <style>
   @page { size: A4; margin: 0; }
   :root{
-    --ink:#2b2622; --soft:#7a6f66; --green:#3f5a46; --brown:#8a5a3b; --line:#d9cfc3; --paper:#fbf8f3;
+    --ink:#14110f; --soft:#3d3630; --green:#1d5a36; --brown:#7b3412; --hot:#c0261b; --line:#6e6259;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{width:210mm;height:297mm}
   body{font-family:'Noto Sans KR',sans-serif;color:var(--ink);background:#fff;
        -webkit-print-color-adjust:exact;print-color-adjust:exact}
   .page{width:210mm;height:297mm;padding:11mm;}
-  .frame{height:100%;background:var(--paper);border:1.2px solid var(--ink);position:relative;padding:15mm 14mm 11mm;}
-  .frame::after{content:"";position:absolute;inset:2.2mm;border:.5px solid var(--ink);pointer-events:none}
+  .frame{height:100%;background:#fff;border:2.4px solid var(--ink);position:relative;padding:15mm 14mm 11mm;}
+  .frame::after{content:"";position:absolute;inset:2.4mm;border:1.1px solid var(--brown);pointer-events:none}
 
-  header{text-align:center;margin-bottom:11mm}
-  .eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;color:var(--brown);letter-spacing:.06em}
-  h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:64px;letter-spacing:.32em;line-height:1;margin:2mm 0 3mm .32em}
+  header{text-align:center;margin-bottom:8mm}
+  .eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:19px;color:var(--brown);letter-spacing:.06em}
+  h1{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:68px;letter-spacing:.32em;line-height:1;margin:2mm 0 3mm .32em}
   .orn{display:flex;align-items:center;justify-content:center;gap:4mm;color:var(--brown)}
-  .orn span{display:block;width:26mm;height:.6px;background:var(--brown)}
-  .note{font-size:10.5px;color:var(--soft);margin-top:3mm;letter-spacing:.04em}
+  .orn span{display:block;width:28mm;height:2px;background:var(--brown)}
+  .orn svg ellipse,.orn svg path{stroke-width:2}
+  .note{font-size:12.5px;font-weight:500;color:var(--soft);margin-top:3mm;letter-spacing:.04em}
 
   .cols{display:grid;grid-template-columns:1fr 1fr;column-gap:11mm;position:relative}
-  .cols::before{content:"";position:absolute;left:50%;top:2mm;bottom:2mm;width:.6px;background:var(--line)}
+  .cols::before{content:"";position:absolute;left:50%;top:2mm;bottom:2mm;width:1.2px;background:var(--line)}
 
-  section{margin-bottom:10mm}
-  .sh{display:flex;align-items:baseline;gap:3mm;margin-bottom:3.2mm;padding-bottom:2mm;border-bottom:1.4px solid var(--ink)}
-  .sh h2{font-family:'Gowun Batang',serif;font-weight:700;font-size:21px;letter-spacing:.05em}
-  .sh .en{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;color:var(--brown)}
-  .sh .tag{margin-left:auto;font-size:9.5px;font-weight:500;letter-spacing:.12em;color:var(--green);border:1px solid var(--green);border-radius:20px;padding:.6mm 2.4mm}
-  .sh .tag.hot{color:#b4532f;border-color:#b4532f}
+  section{margin-bottom:8.5mm}
+  .sh{display:flex;align-items:center;gap:3mm;margin-bottom:3mm;padding-bottom:2mm;border-bottom:2.4px solid var(--ink)}
+  .sh h2{font-family:'Gowun Batang',serif;font-weight:700;font-size:23px;letter-spacing:.05em}
+  .sh .en{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:18px;color:var(--brown);padding-top:1mm}
+  .sh .tag{margin-left:auto;font-size:11px;font-weight:700;letter-spacing:.12em;color:#fff;background:var(--green);border-radius:20px;padding:.8mm 3mm}
+  .sh .tag.hot{background:var(--hot)}
 
   ul{list-style:none}
-  li{display:flex;align-items:baseline;font-size:15.5px;padding:2.15mm 0}
-  li .n{font-weight:500;white-space:nowrap}
-  li .n small{font-size:10.5px;color:var(--soft);font-weight:400;margin-left:1.4mm}
-  li .dots{flex:1;border-bottom:1.2px dotted #b9ada0;margin:0 2.4mm;transform:translateY(-3px)}
-  li .p{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:19px;min-width:8mm;text-align:right;font-variant-numeric:lining-nums}
+  li{display:flex;align-items:baseline;font-size:15.5px;padding:1.85mm 0}
+  li .n{font-weight:700;white-space:nowrap}
+  li .dots{flex:1;border-bottom:2px dotted var(--line);margin:0 2.4mm;transform:translateY(-3px)}
+  li .p{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:20px;min-width:8mm;text-align:right;font-variant-numeric:lining-nums}
   .gap{height:2.6mm}
-  .sh .colh{font-size:9.5px;font-weight:700;letter-spacing:.12em;color:var(--green);width:10mm;text-align:right}
-  .sh .colh.hot{margin-left:auto;color:#b4532f}
-  .two .p{min-width:10mm}
-  .sub{font-size:10.5px;color:var(--soft);margin:-1mm 0 1.6mm;letter-spacing:.03em}
+  /* coffee: two price columns aligned under HOT / ICE pills */
+  .sh .colh{width:13mm;text-align:center;font-size:11px;font-weight:700;letter-spacing:.1em;color:#fff;background:var(--green);border-radius:20px;padding:.8mm 0}
+  .sh .colh.hot{margin-left:auto;background:var(--hot)}
+  .two .p{width:13mm;min-width:0;text-align:center}
+  .two .p + .p{margin-left:3mm}
+  .two .p.h{color:var(--hot)}
+  .two .p.i{color:var(--green)}
 
-  footer{position:absolute;left:0;right:0;bottom:9mm;text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:var(--soft);letter-spacing:.08em}
+  footer{position:absolute;left:0;right:0;bottom:9mm;text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:16px;color:var(--brown);letter-spacing:.08em}
 </style>
 </head>
 <body>
@@ -65,22 +68,22 @@
       <section>
         <div class="sh"><h2>커피</h2><span class="en">Coffee</span><span class="colh hot">HOT</span><span class="colh">ICE</span></div>
         <ul class="two">
-          <li><span class="n">아메리카노</span><span class="dots"></span><span class="p">3.5</span><span class="p">3.5</span></li>
-          <li><span class="n">헤이즐넛 아메리카노</span><span class="dots"></span><span class="p">4.0</span><span class="p">4.0</span></li>
-          <li><span class="n">바닐라 아메리카노</span><span class="dots"></span><span class="p">4.0</span><span class="p">4.0</span></li>
+          <li><span class="n">아메리카노</span><span class="dots"></span><span class="p h">3.5</span><span class="p i">3.5</span></li>
+          <li><span class="n">헤이즐넛 아메리카노</span><span class="dots"></span><span class="p h">4.0</span><span class="p i">4.0</span></li>
+          <li><span class="n">바닐라 아메리카노</span><span class="dots"></span><span class="p h">4.0</span><span class="p i">4.0</span></li>
           <div class="gap"></div>
-          <li><span class="n">카페라떼</span><span class="dots"></span><span class="p">4.5</span><span class="p">4.5</span></li>
-          <li><span class="n">카푸치노</span><span class="dots"></span><span class="p">4.5</span><span class="p">4.5</span></li>
-          <li><span class="n">바닐라라떼</span><span class="dots"></span><span class="p">4.5</span><span class="p">4.5</span></li>
-          <li><span class="n">헤이즐넛라떼</span><span class="dots"></span><span class="p">4.5</span><span class="p">4.5</span></li>
+          <li><span class="n">카페라떼</span><span class="dots"></span><span class="p h">4.5</span><span class="p i">4.5</span></li>
+          <li><span class="n">카푸치노</span><span class="dots"></span><span class="p h">4.5</span><span class="p i">4.5</span></li>
+          <li><span class="n">바닐라라떼</span><span class="dots"></span><span class="p h">4.5</span><span class="p i">4.5</span></li>
+          <li><span class="n">헤이즐넛라떼</span><span class="dots"></span><span class="p h">4.5</span><span class="p i">4.5</span></li>
           <div class="gap"></div>
-          <li><span class="n">카페모카</span><span class="dots"></span><span class="p">5.0</span><span class="p">5.0</span></li>
-          <li><span class="n">카라멜마끼아또</span><span class="dots"></span><span class="p">5.0</span><span class="p">5.0</span></li>
+          <li><span class="n">카페모카</span><span class="dots"></span><span class="p h">5.0</span><span class="p i">5.0</span></li>
+          <li><span class="n">카라멜마끼아또</span><span class="dots"></span><span class="p h">5.0</span><span class="p i">5.0</span></li>
         </ul>
       </section>
 
       <section>
-        <div class="sh"><h2>라떼</h2><span class="en">Non-Coffee Latte</span></div>
+        <div class="sh"><h2>라떼</h2><span class="en">Non-Coffee Latte</span><span class="tag hot">HOT</span></div>
         <ul>
           <li><span class="n">초코라떼</span><span class="dots"></span><span class="p">4.5</span></li>
           <li><span class="n">곡물라떼</span><span class="dots"></span><span class="p">5.0</span></li>
