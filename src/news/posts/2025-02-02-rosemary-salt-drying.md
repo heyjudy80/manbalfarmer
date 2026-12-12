@@ -6,6 +6,7 @@ summary: 설 연휴와 겨울 휴무 동안 허브를 따서 말리고, 로즈�
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-02-02-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DFjX4GISwBo/
 ---
 설 연휴에 이어 겨울 휴무가 길어지던 때, 그냥 쉬기 아까워 하우스에서 허브를 따다 이것저것 만들어 보았습니다. 로즈마리 잎을 떼어 넓게 펼쳐 말리고, 넓적한 허브 잎은 채반에 한 장씩 겹치지 않게 놓아 말렸어요. 그렇게 말린 로즈마리로 **로즈마리 솔트**도 만들어 봤습니다. 만들 때 가장 중요한 건 역시 맛이었어요.
 

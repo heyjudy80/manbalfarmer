@@ -6,6 +6,7 @@ summary: 국내산 무농약 로즈마리를 말린 건 로즈마리를 준비�
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-02-17-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DGLJX4Yyj-D/
 ---
 **국내산 무농약 로즈마리**를 정성껏 말린 건 로즈마리를 준비하고 있어요. 생잎으로 요리할 때와는 또 다른, 차로 마시는 로즈마리만의 색다른 향을 느껴 보실 수 있답니다.
 

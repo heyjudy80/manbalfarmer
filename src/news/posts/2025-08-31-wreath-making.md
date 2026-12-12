@@ -6,6 +6,7 @@ summary: 열매, 꽃, 잎으로 리스를 만들었어요. 정답은 없고 각�
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-08-31-n41-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DOAsUJuAXL4/
 ---
 넛츠, 드라이플라워, 프리저브드 소재로 **리스**를 만들었어요. 열매, 꽃, 잎을 하나씩 얹다 보면 아무 생각 없이 빠져들게 돼요.
 

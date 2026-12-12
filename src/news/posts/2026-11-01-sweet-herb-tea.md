@@ -6,6 +6,7 @@ summary: 말린 오렌지 슬라이스 위에 허브와 스파이스를 올린 �
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-11-01-n77-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DfN33twnyeg/
 ---
 추운 계절이 돌아왔어요. 상큼한 오렌지와 향긋한 허브의 만남, **스윗허브티**예요!
 

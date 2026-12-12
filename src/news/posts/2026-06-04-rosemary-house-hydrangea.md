@@ -6,6 +6,7 @@ summary: 로즈마리 향이 가득한 하우스 안, 수줍게 핀 분홍 수�
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-06-04-n67-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DZKpXgCuhLc/
 ---
 이곳 의자에 앉아 있으면 아름다운 풍경의 일부가 된 기분이에요. **로즈마리 향이 가득한 하우스**, 그 속에 수줍게 피어난 **분홍 수국**이라니!
 

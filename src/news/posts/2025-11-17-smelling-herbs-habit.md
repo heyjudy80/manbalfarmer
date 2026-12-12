@@ -6,6 +6,7 @@ summary: 스피아민트 향이 안 난다는 리뷰를 보고, 매일 허브 �
 herb: spearmint
 thumbnail: /assets/uploads/insta-2025-11-17-n52-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DRI3SXcAVBG/
 ---
 언젠가 스토어 리뷰에서 **스피아민트 향이 안 난다**는 글을 봤어요. 당연히 나는 거 아닌가? 많은 생각이 들었어요.
 

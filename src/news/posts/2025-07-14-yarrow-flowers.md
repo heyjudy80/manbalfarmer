@@ -6,6 +6,7 @@ summary: 화이트, 핑크, 진분홍 톱풀 꽃이 피었어요. 작은 꽃들�
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-07-14-n34-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DMFSlHxyDVl/
 ---
 비 오기 전 **톱풀 꽃**과 꽃놀이 중이에요. 화이트, 핑크, 진분홍까지 색도 다양해요.
 

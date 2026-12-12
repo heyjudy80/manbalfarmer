@@ -6,6 +6,7 @@ summary: 많은 일을 했는데 또 많은 일이 남았어요. 허브팜&캠�
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-09-01-n71-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/Dcv1kv7AaBq/
 ---
 많은 일을 했는데, 또 많은 일이 남았다는 무시무시한 이야기... 끝은 언젠가 나겠죠! 지지 말자!
 

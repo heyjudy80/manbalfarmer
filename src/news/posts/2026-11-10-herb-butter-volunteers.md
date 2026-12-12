@@ -6,6 +6,7 @@ summary: 예산장애인복지관 자원봉사자님들과 로즈마리를 맛�
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-11-10-n81-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DflFGTlH0bi/
 ---
 **예산장애인복지관** 자원봉사자님들과 함께 **허브버터 만들기** 체험을 했어요. 로즈마리를 맛보고, 즐기고, 향기까지 느끼는 오감 만족 프로그램이었답니다. 마음속 바구니에 향기까지 가득 담아 가셨길 바라요.
 

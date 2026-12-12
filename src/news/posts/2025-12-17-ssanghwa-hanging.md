@@ -6,6 +6,7 @@ summary: 아홉 번 찌고 말리는 과정을 끝낸 유자쌍화차를 크리�
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-12-17-n55-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DSYkZ69EntG/
 ---
 아홉 번 찌고 아홉 번 말리는 **구증구포**를 끝내고, 유자쌍화차를 걸어 말리는 중이에요. 줄줄이 걸어 두니 크리스마스 장식 같은 느낌이에요.
 

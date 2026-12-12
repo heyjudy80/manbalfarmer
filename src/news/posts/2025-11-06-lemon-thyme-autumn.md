@@ -6,6 +6,7 @@ summary: 위로 자란 레몬타임 줄기가 붉게 물들기 시작했어요. 
 herb: lemon-thyme
 thumbnail: /assets/uploads/insta-2025-11-06-n50-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DQshBu8Acdv/
 ---
 안쪽으로 자라는 레몬타임은 아직 괜찮은데, 위로 난 줄기는 벌써 **빨갛게** 물들고 있어요. 그래도 레몬 향은 여전히 뿜뿜!
 

@@ -6,6 +6,7 @@ summary: 「창의적이기 위해 가장 필요한 것은 실행에 옮기는 �
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-03-17-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DHS6-l0SKac/
 ---
 일주일을 시작하는 월요일, **보타미 가드닝 클래스**에서 공부하고 있어요. "창의적이기 위해 가장 필요한 것은 생각만 하는 것이 아니라 실행에 옮기는 것이다"라는 말을 마음에 새기며 직접 손으로 해 보는 중입니다.
 

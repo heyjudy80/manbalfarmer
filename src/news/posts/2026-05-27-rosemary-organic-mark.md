@@ -6,6 +6,7 @@ summary: 무농약 인증 마크가 필요한 업체에는 로즈마리에 마�
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-05-27-n66-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DY1nowxBooi/
 ---
 진한 허브 향! 저희 농장 로즈마리는 **무농약 인증**을 받았어요. **인증 마크가 필요한 업체**에는 마크를 붙여서 보내 드립니다.
 

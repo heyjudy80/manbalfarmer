@@ -6,6 +6,7 @@ summary: 단풍나무도 심고 꽃이 예쁘게 핀 라일락도 심었습니�
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-04-20b-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DIrFhkvS54O/
 ---
 단풍나무도 심고, 꽃이 예쁘게 핀 **라일락** 나무도 심었어요. 조경은 나무 심기가 먼저라고들 하죠. 어느 순서가 정답인지는 모르지만, 나무가 자라는 모습을 상상하며 하나씩 채워 가고 있습니다.
 

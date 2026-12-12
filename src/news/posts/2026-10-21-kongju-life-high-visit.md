@@ -6,6 +6,7 @@ summary: 공주생명고 치유농업학과 학생들이 허브티 시음, 허�
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-10-21-n75-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DevZoVmmcJl/
 ---
 **공주생명고 치유농업학과** 학생들이 다녀갔어요. 하늘이 예뻤던 하루였답니다.
 

@@ -6,6 +6,7 @@ summary: 막연하게 꿈꾸던 정원을 어떻게 그려 나갈지, 가드닝 
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-02-12-n58-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DUq8epmE_li/
 ---
 막연하게 꿈만 꾸던 정원을 어떻게 그려 나가야 할지, 식물들이 가진 각자의 리듬을 어떻게 맞춰 줘야 할지 배우고 왔어요. 가드닝의 열정이 느껴지는 많은 분들과 함께한 소중한 시간이었어요.
 

@@ -6,6 +6,7 @@ summary: 보라색 꽃이 활짝 핀 모나라벤더. 여름 나방 피해를 �
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-10-18-n47-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DP7zNNBAc-w/
 ---
 요즘 보라색 꽃이 활짝 피는 중이에요. **해피블루 모나라벤더**(Plectranthus 'Mona Lavender')예요.
 

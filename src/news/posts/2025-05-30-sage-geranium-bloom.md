@@ -6,6 +6,7 @@ summary: 꽃 보기 좋은 요즘, 붉은 세이지와 분홍 제라늄이 활�
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-05-30-n26-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DKQk_STSPri/
 ---
 꽃 보기 좋은 요즘이에요! 붉은 **세이지**와 분홍빛 **제라늄**이 활짝 피었어요.
 

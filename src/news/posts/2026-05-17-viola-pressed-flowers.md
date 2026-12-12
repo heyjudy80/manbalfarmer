@@ -6,6 +6,7 @@ summary: 올해 봄을 책장 사이에 담았어요. 비올라 꽃으로 압화
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-05-17-n65-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DYb7F0ZGcG2/
 ---
 책장 사이에 올해의 봄을 담는 중이에요. 조심스레 모은 **비올라** 꽃으로 오랜만에 **압화**를 만들었어요. 마침 비올라 씨앗도 톡톡 떨어지기 시작했어요! 떨어진 씨앗은 잘 모아 두었다가 내년에 다시 싹 틔우기에 도전할 거예요.
 

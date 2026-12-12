@@ -6,6 +6,7 @@ summary: 꽃도 심고 분갈이도 하는, 사계절 중 가장 부지런해지
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-03-09-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DG9mN3LyYTc/
 ---
 봄입니다. 꽃도 심고 분갈이도 하고, 사계절 중 가장 부지런해지는 계절이에요. 노란 팬지가 먼저 피어 농장에 봄을 알려 주었습니다.
 

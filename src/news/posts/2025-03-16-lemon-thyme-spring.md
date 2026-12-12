@@ -6,6 +6,7 @@ summary: 추위를 견디느라 붉어졌던 레몬타임 잎이 봄을 맞아 �
 herb: lemon-thyme
 thumbnail: /assets/uploads/insta-2025-03-16-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DHQDW3kSzrF/
 ---
 레몬타임이 예뻐지는 계절이 왔어요. 겨울의 매서운 추위를 견디느라 붉게 물들었던 잎이 사라지고, 봄을 맞아 다시 초록빛을 띠기 시작했습니다. 향기와 초록을 가득 머금은 레몬타임이 요즘 하우스에서 가장 빛나고 있어요.
 

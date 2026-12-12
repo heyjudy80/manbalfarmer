@@ -6,6 +6,7 @@ summary: 더운 여름 쉬는 시간에 아들이 어릴 때 좋아했던 공룡
 herb: rosemary
 thumbnail: /assets/uploads/insta-2025-07-11-n33-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DL97PTdy2io/
 ---
 더워서 축 처지지 말고 쉬는 시간은 즐기자! **이끼 테라리움**을 만들었어요. 아들이 어릴 때 좋아했던 공룡을 넣어 **공룡시대 테라리움**으로 꾸며 봤답니다. 중학생이 된 아들에게 "너 좋아하던 거 만들었어" 하고 보여 줬더니 웃어 주더라고요.
 

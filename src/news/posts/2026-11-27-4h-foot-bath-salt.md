@@ -6,6 +6,7 @@ summary: 예산군 4-H본부회에서 방문해 허브 족욕솔트 만들기와
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-11-27-n83-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/DgQu93ok1bn/
 ---
 11월의 끝자락, **예산군 4-H본부회**에서 허브버킷을 찾아 주셨어요.
 

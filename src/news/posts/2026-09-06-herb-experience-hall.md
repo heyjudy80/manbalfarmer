@@ -6,6 +6,7 @@ summary: OSB 합판 벽, 바크 바닥, 화이트 테이블과 초록 의자로 
 herb: rosemary
 thumbnail: /assets/uploads/insta-2026-09-06-n72-1.webp
 fromInstagram: true
+instagram: https://www.instagram.com/p/Dc8oOooH8iw/
 ---
 드디어 완성! 감성 가득한 **허브 체험 교육장**이에요. 따뜻한 햇살이 가득 들어와요.
 
