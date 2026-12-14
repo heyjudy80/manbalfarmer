@@ -29,7 +29,7 @@ thumbnail: /assets/uploads/xmas-2026/04-drink-garnish.webp
 ## 더 잘하는 팁
 - 해외 홀리데이 칵테일 가이드에서는 로즈마리를 **시럽으로 만들어** 음료에 넣고, 같은 가지로 장식까지 하는 방법도 소개해요.
 - 스프리츠 같은 음료에서는 **민트 대신 로즈마리**로 바꿔 겨울 버전을 만드는 아이디어도 있어요.
-- 냉동 가능한 잔에 로즈마리 가지를 거꾸로 넣고 물을 채워 얼리면, 잔 속에 트리가 갇힌 듯한 얼음이 만들어져요. 이 방법도 해외에서 소개되어 있어요.
+- 냉동 가능한 잔에 로즈마리 가지를 세워 넣고 물을 채워 얼리면, 잔 속에 트리가 갇힌 듯한 얼음이 만들어져요. 이 방법도 해외에서 소개되어 있어요.
 
 ## 카페·베이커리 사장님이라면
 - 에이드나 하이볼 같은 기존 메뉴에 가니쉬만 바꿔 '크리스마스 에디션'으로 팔 수 있어요. 새 메뉴 개발 없이 시즌 분위기를 낼 수 있어요.
@@ -47,10 +47,12 @@ thumbnail: /assets/uploads/xmas-2026/04-drink-garnish.webp
 
 ---
 
+<!-- 참고한 자료 (사장님 요청으로 화면에서 숨김, 기록용 보관)
 **참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
 - [Food Republic, TikTok's Rosemary Hack For Mini Christmas Tree Cocktails](https://www.foodrepublic.com/stories/tiktoks-rosemary-hack-for-mini-christmas-tree-cocktails/)
 - [Craft Gin Club, Best Christmas cocktail garnishes](https://www.craftginclub.co.uk/ginnedmagazine/best-christmas-cocktail-garnishes)
 - [Hy-Vee, Holiday Cocktail Garnishes](https://www.hy-vee.com/recipes-ideas/advice-how-tos/holidays/christmas/cocktail-garnishes)
 - [Dan Murphy's, Festive drink garnishes](https://www.danmurphys.com.au/dans-daily/learn/best-festive-drink-garnishes)
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

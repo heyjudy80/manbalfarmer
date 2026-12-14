@@ -46,11 +46,13 @@ thumbnail: /assets/uploads/xmas-2026/05-roast-beef.webp
 
 ---
 
+<!-- 참고한 자료 (사장님 요청으로 화면에서 숨김, 기록용 보관)
 **참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
 - [Williams-Sonoma, Rosemary-Rubbed Prime Rib](https://www.williams-sonoma.com/m/recipe/rosemary-rubbed-prime-rib.html)
 - [Waitrose, Roast turkey with rosemary, thyme & lemon butter](https://www.waitrose.com/ecom/recipe/roast-turkey-with-rosemary-thyme-lemon-butter)
 - [Haute & Healthy Living, Christmas beef roast](https://hauteandhealthyliving.com/christmas-beef-roast/)
 - [Hungry Healthy Happy, Christmas chicken](https://hungryhealthyhappy.com/christmas-chicken/)
 - 검색량: 네이버 키워드 도구 기준, 2026년 12월 조회 (월간 PC+모바일 검색수)
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

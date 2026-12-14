@@ -49,10 +49,12 @@ thumbnail: /assets/uploads/xmas-2026/08-lemon-thyme-chicken.webp
 
 ---
 
+<!-- 참고한 자료 (사장님 요청으로 화면에서 숨김, 기록용 보관)
 **참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
 - [Williams-Sonoma, Lemon-Thyme Chicken](https://www.williams-sonoma.com/recipe/lemon-thyme-chicken.html)
 - [America's Test Kitchen, Lemon-Thyme Butter](https://www.americastestkitchen.com/recipes/5275-lemon-thyme-butter-for-walk-away-roast-chicken)
 - [Experience Life, Lemon Thyme Spritzer](https://experiencelife.lifetime.life/recipe/lemon-thyme-spritzer/)
 - [Williams-Sonoma, Spiced Honey Apple Spritz](https://www.williams-sonoma.com/m/recipe/spiced-honey-apple-spritz.amp.html)
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

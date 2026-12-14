@@ -47,9 +47,11 @@ thumbnail: /assets/uploads/xmas-2026/09-catnip-sock.webp
 
 ---
 
+<!-- 참고한 자료 (사장님 요청으로 화면에서 숨김, 기록용 보관)
 **참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
 - [PDSA, How to make a DIY cat toy this Christmas](https://www.pdsa.org.uk/what-we-do/blog/how-to-make-a-diy-cat-toy-this-christmas)
 - [Catster, DIY catnip toys](https://www.catster.com/lifestyle/diy-catnip-toys/)
 - [HGTV, How to Make a Christmas Catnip Toy](https://www.hgtv.com/decorating/diy/how-to-make-a-christmas-catnip-toy)
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

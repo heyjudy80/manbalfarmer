@@ -2,17 +2,17 @@
 title: "크리스마스케이크 만들기, 로즈마리로 '눈 덮인 트리 숲' 장식하는 법"
 date: 2026-12-07T10:58:00+09:00
 category: 허브 활용팁
-summary: "생 로즈마리 가지를 거꾸로 세워 작은 트리 숲을 만드는 케이크 장식. 준비물과 만드는 순서, 컵케이크·리스 버전까지 정리했어요."
+summary: "생 로즈마리 가지를 세워 작은 트리 숲을 만드는 케이크 장식. 준비물과 만드는 순서, 컵케이크·리스 버전까지 정리했어요."
 herb: rosemary
 aiImage: true
 thumbnail: /assets/uploads/xmas-2026/01a-cake-forest.webp
 ---
 크리스마스케이크는 한 달에 4만 번 넘게 검색될 만큼 12월에 가장 많이 찾는 디저트예요. 그런데 장식은 대부분 플라스틱 트리나 설탕 장식 쪽으로 비슷비슷하죠.
 
-영국과 미국의 홈베이킹 레시피를 보면 **생 로즈마리 가지를 거꾸로 세워 작은 트리 숲을 만드는 장식**이 해마다 등장해요. 영국 마트 레시피에서는 이 장식을 'Frosted Forest(눈 덮인 숲)'라고 부르고, 프랑스 블로그에서는 '눈 덮인 작은 크리스마스트리'처럼 보인다고 소개해요. 진짜 식물이라 향도 좋고, 사진에서도 플라스틱 장식과 확실히 달라 보여요.
+영국과 미국의 홈베이킹 레시피를 보면 **생 로즈마리 가지를 세워 작은 트리 숲을 만드는 장식**이 해마다 등장해요. 영국 마트 레시피에서는 이 장식을 'Frosted Forest(눈 덮인 숲)'라고 부르고, 프랑스 블로그에서는 '눈 덮인 작은 크리스마스트리'처럼 보인다고 소개해요. 진짜 식물이라 향도 좋고, 사진에서도 플라스틱 장식과 확실히 달라 보여요.
 
-![로즈마리 가지를 거꾸로 세워 만든 '트리 숲' 케이크 (연출 이미지)](/assets/uploads/xmas-2026/01a-cake-forest.webp)
-*로즈마리 가지를 거꾸로 세워 만든 '트리 숲' 케이크 (연출 이미지)*
+![로즈마리 가지를 세워 만든 '트리 숲' 케이크 (연출 이미지)](/assets/uploads/xmas-2026/01a-cake-forest.webp)
+*로즈마리 가지를 세워 만든 '트리 숲' 케이크 (연출 이미지)*
 
 ## 준비물
 - 생 로즈마리 (케이크 1개에 가지 8~12개)
@@ -51,11 +51,13 @@ thumbnail: /assets/uploads/xmas-2026/01a-cake-forest.webp
 
 ---
 
+<!-- 참고한 자료 (사장님 요청으로 화면에서 숨김, 기록용 보관)
 **참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
 - [Ocado, Frosted forest cake topping](https://www.ocado.com/recipes/frosted-forest-cake-topping/206012)
 - [Co-op, Christmas tree cake](https://www.coop.co.uk/recipes/christmas-tree-cake)
 - [La Cuisine de Géraldine, Sugared Rosemary](https://lacuisinedegeraldine.fr/en/sugared-rosemary)
 - [Gardening Know How, Rosemary Decor Ideas](https://www.gardeningknowhow.com/ideas-inspiration/rosemary-decor-ideas)
 - 검색량: 네이버 키워드 도구 기준, 2026년 12월 조회 (월간 PC+모바일 검색수)
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

@@ -48,10 +48,12 @@ thumbnail: /assets/uploads/xmas-2026/02-sugared.webp
 
 ---
 
+<!-- 참고한 자료 (사장님 요청으로 화면에서 숨김, 기록용 보관)
 **참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
 - [Baker Bettie, How to make sugared rosemary](https://bakerbettie.com/how-to-make-sugared-rosemary/)
 - [Kitchen Treaty, Sugared rosemary](https://www.kitchentreaty.com/sugared-rosemary/)
 - [Ella Claire Inspired, Sugared rosemary sprigs](https://www.ellaclaireinspired.com/sugared-rosemary-sprigs/)
 - [La Cuisine de Géraldine, Sugared Rosemary](https://lacuisinedegeraldine.fr/en/sugared-rosemary)
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

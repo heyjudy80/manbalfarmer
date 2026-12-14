@@ -48,9 +48,11 @@ thumbnail: /assets/uploads/xmas-2026/07-mint-hot-choc.webp
 
 ---
 
+<!-- 참고한 자료 (사장님 요청으로 화면에서 숨김, 기록용 보관)
 **참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
 - [The Little Epicurean, Mint Hot Chocolate](https://thelittleepicurean.com/2014/11/mint-hot-chocolate.html)
 - [Taste of Home, Favorite Mint Hot Chocolate](https://www.tasteofhome.com/recipes/favorite-mint-hot-chocolate/)
 - [Pinch of Yum, Peppermint Mocha](https://pinchofyum.com/?p=27232)
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*
