@@ -56,5 +56,6 @@ thumbnail: /assets/uploads/xmas-2026/01a-cake-forest.webp
 - [Co-op, Christmas tree cake](https://www.coop.co.uk/recipes/christmas-tree-cake)
 - [La Cuisine de Géraldine, Sugared Rosemary](https://lacuisinedegeraldine.fr/en/sugared-rosemary)
 - [Gardening Know How, Rosemary Decor Ideas](https://www.gardeningknowhow.com/ideas-inspiration/rosemary-decor-ideas)
+- 검색량: 네이버 키워드 도구 기준, 2026년 12월 조회 (월간 PC+모바일 검색수)
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

@@ -1,19 +1,42 @@
 ---
 layout: base.njk
-title: 농장 소식 · 허브 활용팁
-description: 맨발의농부의 수확·출고 소식, 생허브 보관법과 카페·베이커리 활용팁, 농장 이야기를 전합니다.
+pagination:
+  data: collections.newsPages
+  size: 1
+  alias: np
+  addAllPagesToCollections: true
+permalink: "{{ np.url }}"
+eleventyComputed:
+  title: "{% if np.slug %}{{ np.name }} · {% endif %}농장 소식{% if np.page > 1 %} ({{ np.page }}쪽){% endif %}"
+  description: "맨발의농부의 수확·출고 소식, 생허브 보관법과 카페·베이커리 활용팁, 농장 이야기와 허브버킷 체험 소식을 전합니다."
 ---
 <section class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
   <h1 class="mt-1.5 text-2xl font-bold text-forest sm:text-3xl">맨발의농부 소식 · 허브 이야기</h1>
-  <div class="mt-6 flex flex-wrap gap-2">
-    {%- for c in ["전체", "수확·출고 소식", "허브 활용팁", "농장 이야기", "허브버킷 체험"] %}
-    <button type="button" data-news-filter="{{ c }}" class="news-filter-btn {% if loop.first %}is-active{% endif %} rounded-full px-4 py-2 text-xs font-semibold transition sm:text-sm">{{ c }}</button>
+  <nav class="mt-6 flex flex-wrap gap-2" aria-label="소식 분류">
+    {%- for c in newsCategories %}
+    <a href="{{ c.url }}" class="news-filter-btn {% if c.slug == np.slug %}is-active{% endif %} inline-flex items-center rounded-full px-4 py-2 text-xs font-semibold transition sm:text-sm"{% if c.slug == np.slug %} aria-current="page"{% endif %}>{{ c.name }}</a>
     {%- endfor %}
-  </div>
-  <div id="newsGrid" class="mt-6 grid gap-5 md:grid-cols-3">
-    {%- for post in collections.news %}
+  </nav>
+  <p class="mt-4 text-xs text-earth">{{ np.name }} {{ np.count }}개{% if np.total > 1 %} · {{ np.page }} / {{ np.total }}쪽{% endif %}</p>
+
+  {%- if np.items.length %}
+  <div class="mt-4 grid gap-5 md:grid-cols-3">
+    {%- for post in np.items %}
       {% include "news-card.njk" %}
     {%- endfor %}
   </div>
-  <p id="newsEmpty" class="mt-6 hidden rounded-2xl border border-dashed border-line bg-white p-8 text-center text-sm text-earth">해당 분류의 소식이 아직 없습니다.</p>
+  {%- else %}
+  <p class="mt-6 rounded-2xl border border-dashed border-line bg-white p-8 text-center text-sm text-earth">해당 분류의 소식이 아직 없습니다.</p>
+  {%- endif %}
+
+  {%- if np.total > 1 %}
+  <nav class="mt-10 flex flex-wrap items-center justify-center gap-2" aria-label="페이지 이동">
+    {%- if np.prev %}<a href="{{ np.prev }}" class="inline-flex min-h-[44px] items-center rounded-full border border-line bg-white px-5 text-sm font-semibold text-forest hover:bg-sand">이전</a>{% endif %}
+    {%- for n in range(1, np.total + 1) %}
+    {%- set u = ("/news/" + (np.slug + "/" if np.slug else "") + ("page/" + n + "/" if n > 1 else "")) %}
+    <a href="{{ u }}" class="inline-flex h-11 w-11 items-center justify-center rounded-full text-sm font-semibold {% if n == np.page %}bg-forest text-cream{% else %}border border-line bg-white text-forest hover:bg-sand{% endif %}"{% if n == np.page %} aria-current="page"{% endif %}>{{ n }}</a>
+    {%- endfor %}
+    {%- if np.next %}<a href="{{ np.next }}" class="inline-flex min-h-[44px] items-center rounded-full border border-line bg-white px-5 text-sm font-semibold text-forest hover:bg-sand">다음</a>{% endif %}
+  </nav>
+  {%- endif %}
 </section>

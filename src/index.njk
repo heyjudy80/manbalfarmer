@@ -44,8 +44,8 @@ permalink: /
         그날 바로 보내 드립니다
       </h1>
       <p class="mt-4 text-[15px] leading-relaxed text-forest/80 sm:text-base">
-        로즈마리, 음료용·데코용 애플민트, 스피아민트, 타임, 학자스민, 캣닢, 스머지스틱까지.
-        용도와 규격에 맞춰 당일 수확한 생허브만 골라 당일 출고합니다.
+        충남 예산에서 로즈마리, 애플민트, 스피아민트, 커먼타임, 레몬타임, 학자스민, 캣닢을 키우고 스머지스틱까지 판매하는 무농약 인증 생허브 농장입니다.
+        카페·베이커리의 음료와 케이크 장식, 가정의 요리, 반려묘 보호자를 위한 캣닢까지 필요한 만큼 소량으로도 주문할 수 있습니다.
       </p>
       <div class="mt-7 flex flex-wrap gap-3">
         {%- if site.coupang %}
@@ -175,6 +175,31 @@ permalink: /
     {%- for post in collections.news | limit(3) %}
       {% include "news-card.njk" %}
     {%- endfor %}
+  </div>
+</section>
+
+<section id="about" class="border-y border-line bg-sand/60 py-14">
+  <div class="mx-auto grid max-w-6xl gap-8 px-4 sm:px-6 lg:grid-cols-2">
+    <div>
+      <h2 class="text-2xl font-bold text-forest sm:text-3xl">맨발의농부를 소개합니다</h2>
+      <p class="mt-4 text-[15px] leading-relaxed text-forest/85">{{ site.intro }}</p>
+    </div>
+    {%- if site.press.length %}
+    <div>
+      <h2 class="text-lg font-bold text-forest">언론에 소개된 농장</h2>
+      <ul class="mt-4 space-y-3">
+        {%- for a in site.press %}
+        <li>
+          <a href="{{ a.url }}" target="_blank" rel="noopener" class="block rounded-2xl border border-line bg-white p-4 transition hover:border-forest">
+            <span class="text-xs font-semibold text-sage">{{ a.outlet }} · {{ a.date | dateKo }}</span>
+            <span class="mt-1 block text-[15px] font-bold leading-snug text-forest">{{ a.title }}</span>
+            <span class="mt-1 block text-xs text-earth">기사 원문 보기 (새 창)</span>
+          </a>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endif %}
   </div>
 </section>
 

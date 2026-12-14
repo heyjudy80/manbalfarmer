@@ -55,5 +55,6 @@ thumbnail: /assets/uploads/xmas-2026/03-mulled-wine.webp
 - [Food Network, Slow-Cooker Mulled Wine](https://www.foodnetwork.com/recipes/valerie-bertinelli/slow-cooker-mulled-wine-3538904)
 - [Spend With Pennies, Easy Mulled Wine](https://www.spendwithpennies.com/easy-mulled-wine-recipe/)
 - [Well Plated, White Spiced Wine](https://www.wellplated.com/white-spiced-wine/)
+- 검색량: 네이버 키워드 도구 기준, 2026년 12월 조회 (월간 PC+모바일 검색수)
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*
