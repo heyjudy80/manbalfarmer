@@ -1,9 +1,9 @@
 import sys, importlib.util, pathlib
-src, outdir = sys.argv[1], pathlib.Path(sys.argv[2])
+src, outdir = sys.argv[1], pathlib.Path(sys.argv[2]); DATE = sys.argv[3] if len(sys.argv)>3 else "2026-12-07"
 spec = importlib.util.spec_from_file_location("p", src); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 for p in m.P:
     ph = p['photos']
-    L = ["---", f'title: "{p["title"]}"', "date: 2026-12-07", f"tags: [{p['tag']}, {p['herb']}, 맨발의농부]",
+    L = ["---", f'title: "{p["title"]}"', f"date: {DATE}", f"tags: [{p['tag']}, {p['herb']}, 맨발의농부]",
          f"thumbnail: photos/{ph[0][0]}", "status: 사장님 확인 대기", "---", "", f"# {p['title']}", ""]
     L += [para+"\n" for para in p['lead']]
     L += [f"![{ph[0][1]}](photos/{ph[0][0]})", f"*{ph[0][1]}*", ""]
