@@ -23,6 +23,9 @@ module.exports = {
     issuer: "(주)한국유기농인증원"
   },
   // 검색엔진 소유 확인 코드 (도메인 연결 후 입력)
+  // 방문자 통계 코드 (사장님께 받으면 입력)
+  gaId: "",
+  naverAnalyticsId: "",
   naverVerification: "a13eaa58b2eb4262808703639d5e54e37842de67",
   press: [
     { outlet: "월간새농사", date: "2026-10-01", title: "장식용 허브 재배하면서 체험관광형 캠핑장도 시도한 농장!", url: "https://www.saenongsa.net/news/article.html?no=23403" }

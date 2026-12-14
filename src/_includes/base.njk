@@ -11,6 +11,11 @@
   <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
   {%- if site.naverVerification %}<meta name="naver-site-verification" content="{{ site.naverVerification }}" />{% endif %}
   {%- if site.googleVerification %}<meta name="google-site-verification" content="{{ site.googleVerification }}" />{% endif %}
+  {%- if site.gaId %}
+  <!-- 구글 애널리틱스(GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.gaId }}"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ site.gaId }}');</script>
+  {%- endif %}
   <meta property="og:type" content="{{ ogType or 'website' }}" />
   <meta property="og:site_name" content="{{ site.name }}" />
   <meta property="og:title" content="{{ pageTitle }}" />
@@ -129,5 +134,10 @@
   {% include "modals.njk" %}
   <div id="toast" class="pointer-events-none fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-full bg-forest px-5 py-2.5 text-xs font-semibold text-cream opacity-0 shadow-lg transition-opacity duration-300"></div>
   <script src="/assets/js/main.js" defer></script>
+  {%- if site.naverAnalyticsId %}
+  <!-- 네이버 애널리틱스 -->
+  <script src="https://wcs.naver.net/wcslog.js"></script>
+  <script>if(!window.wcs_add) var wcs_add={}; wcs_add["wa"]="{{ site.naverAnalyticsId }}"; if(window.wcs){ wcs_do(); }</script>
+  {%- endif %}
 </body>
 </html>
