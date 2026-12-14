@@ -50,10 +50,11 @@ status: 사장님 확인 대기
 
 ---
 
-**참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
-- [Lana's Cooking, Rosemary Christmas Tree Focaccia](https://www.lanascooking.com/rosemary-christmas-focaccia/)
-- [Lynn's Way of Life, Festive Christmas Focaccia](https://lynnswayoflife.com/festive-christmas-focaccia/)
-- [Noble Pig, Christmas Tree Focaccia Bread](https://noblepig.com/christmas-tree-focaccia-bread/)
-- [Tasty Oven, Christmas Focaccia](https://tastyoven.com/christmas-focaccia)
+<!-- 참고한 자료 (화면에 보이지 않게 주석으로 보관, 사장님 요청 2026-12-14)
+- Lana's Cooking, Rosemary Christmas Tree Focaccia: https://www.lanascooking.com/rosemary-christmas-focaccia/
+- Lynn's Way of Life, Festive Christmas Focaccia: https://lynnswayoflife.com/festive-christmas-focaccia/
+- Noble Pig, Christmas Tree Focaccia Bread: https://noblepig.com/christmas-tree-focaccia-bread/
+- Tasty Oven, Christmas Focaccia: https://tastyoven.com/christmas-focaccia
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

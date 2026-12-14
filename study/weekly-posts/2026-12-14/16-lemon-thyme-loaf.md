@@ -50,10 +50,11 @@ status: 사장님 확인 대기
 
 ---
 
-**참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
-- [Tesco Real Food, Brown butter, lemon and thyme drizzle cake](https://realfood.tesco.com/recipes/brown-butter-lemon-and-thyme-drizzle-cake.html)
-- [Ocado, Lemon Drizzle Loaf with Sumac and Thyme](https://www.ocado.com/recipes/lemon-drizzle-loaf-with-sumac-and-thyme/4QsXGOvdMZZr3uXOobx8Qa)
-- [Nigella Lawson, Thyme and Lemon Bundt Cake](https://www.nigella.com/recipes/thyme-and-lemon-bundt-cake)
-- [Yummy Mummy Club, Glazed Lemon Thyme Loaf](https://www.yummymummyclub.ca/food/recipes/20170605/glazed-lemon-thyme-loaf)
+<!-- 참고한 자료 (화면에 보이지 않게 주석으로 보관, 사장님 요청 2026-12-14)
+- Tesco Real Food, Brown butter, lemon and thyme drizzle cake: https://realfood.tesco.com/recipes/brown-butter-lemon-and-thyme-drizzle-cake.html
+- Ocado, Lemon Drizzle Loaf with Sumac and Thyme: https://www.ocado.com/recipes/lemon-drizzle-loaf-with-sumac-and-thyme/4QsXGOvdMZZr3uXOobx8Qa
+- Nigella Lawson, Thyme and Lemon Bundt Cake: https://www.nigella.com/recipes/thyme-and-lemon-bundt-cake
+- Yummy Mummy Club, Glazed Lemon Thyme Loaf: https://www.yummymummyclub.ca/food/recipes/20170605/glazed-lemon-thyme-loaf
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

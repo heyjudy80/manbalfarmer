@@ -51,10 +51,11 @@ status: 사장님 확인 대기
 
 ---
 
-**참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
-- [The Mediterranean Dish, Cranberry Rosemary Mocktail](https://www.themediterraneandish.com/cranberry-rosemary-mocktail/)
-- [Burpee, Cranberry Rosemary Cocktail](https://www.burpee.com/blogs/edible-gardening/cranberry-rosemary-cocktail)
-- [Pinch of Yum, The Merry Mocktail](https://pinchofyum.com/the-merry-mocktail/print/81072)
-- [My Everyday Table, Cranberry Mocktail Spritzer](https://myeverydaytable.com/cranberry-mocktail-spritzer-with-rosemary/print/42162/)
+<!-- 참고한 자료 (화면에 보이지 않게 주석으로 보관, 사장님 요청 2026-12-14)
+- The Mediterranean Dish, Cranberry Rosemary Mocktail: https://www.themediterraneandish.com/cranberry-rosemary-mocktail/
+- Burpee, Cranberry Rosemary Cocktail: https://www.burpee.com/blogs/edible-gardening/cranberry-rosemary-cocktail
+- Pinch of Yum, The Merry Mocktail: https://pinchofyum.com/the-merry-mocktail/print/81072
+- My Everyday Table, Cranberry Mocktail Spritzer: https://myeverydaytable.com/cranberry-mocktail-spritzer-with-rosemary/print/42162/
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

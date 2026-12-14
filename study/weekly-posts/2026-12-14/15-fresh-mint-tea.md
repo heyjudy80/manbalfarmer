@@ -50,10 +50,11 @@ status: 사장님 확인 대기
 
 ---
 
-**참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
-- [Gimme Some Oven, Fresh Mint Tea](https://www.gimmesomeoven.com/fresh-mint-tea/print-recipe/81159)
-- [A Beautiful Mess, Fresh Mint Tea](https://abeautifulmess.com/fresh-mint-tea/)
-- [Kitchen Treaty, Mint Tea](https://www.kitchentreaty.com/mint-tea/)
-- [Live Eat Learn, Fresh Mint Tea](https://www.liveeatlearn.com/fresh-mint-tea/)
+<!-- 참고한 자료 (화면에 보이지 않게 주석으로 보관, 사장님 요청 2026-12-14)
+- Gimme Some Oven, Fresh Mint Tea: https://www.gimmesomeoven.com/fresh-mint-tea/print-recipe/81159
+- A Beautiful Mess, Fresh Mint Tea: https://abeautifulmess.com/fresh-mint-tea/
+- Kitchen Treaty, Mint Tea: https://www.kitchentreaty.com/mint-tea/
+- Live Eat Learn, Fresh Mint Tea: https://www.liveeatlearn.com/fresh-mint-tea/
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

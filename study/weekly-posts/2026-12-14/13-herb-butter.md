@@ -51,10 +51,11 @@ status: 사장님 확인 대기
 
 ---
 
-**참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
-- [Downshiftology, Herb Compound Butter](https://downshiftology.com/recipes/herb-compound-butter/)
-- [Cleveland Clinic, Compound Butter With Fresh Herbs](https://health.clevelandclinic.org/recipe-compound-butter-fresh-herbs)
-- [Brown Eyed Baker, How To Make Compound Butter](https://www.browneyedbaker.com/?p=22049)
-- [The Daily Meal, How Long Does Compound Butter Last](https://www.thedailymeal.com/1438889/how-long-does-compound-butter-last)
+<!-- 참고한 자료 (화면에 보이지 않게 주석으로 보관, 사장님 요청 2026-12-14)
+- Downshiftology, Herb Compound Butter: https://downshiftology.com/recipes/herb-compound-butter/
+- Cleveland Clinic, Compound Butter With Fresh Herbs: https://health.clevelandclinic.org/recipe-compound-butter-fresh-herbs
+- Brown Eyed Baker, How To Make Compound Butter: https://www.browneyedbaker.com/?p=22049
+- The Daily Meal, How Long Does Compound Butter Last: https://www.thedailymeal.com/1438889/how-long-does-compound-butter-last
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

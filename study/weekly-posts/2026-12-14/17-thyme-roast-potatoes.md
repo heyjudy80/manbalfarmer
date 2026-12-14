@@ -51,10 +51,11 @@ status: 사장님 확인 대기
 
 ---
 
-**참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
-- [RecipeTin Eats, Roast Potatoes](https://www.recipetineats.com/roast-potatoes/)
-- [Abel & Cole, Garlic & Thyme Roast Potatoes](https://abelandcole.co.uk/box-recipes/garlic--thyme-roast-potatoes-2024)
-- [Baked Bree, Roasted Potatoes](https://bakedbree.com/roasted-potatoes-recipe)
-- [Williams Sonoma, Crispy Roasted Potatoes with Thyme](https://www.williams-sonoma.com/recipe/crispy-roasted-potatoes-with-thyme.html)
+<!-- 참고한 자료 (화면에 보이지 않게 주석으로 보관, 사장님 요청 2026-12-14)
+- RecipeTin Eats, Roast Potatoes: https://www.recipetineats.com/roast-potatoes/
+- Abel & Cole, Garlic & Thyme Roast Potatoes: https://abelandcole.co.uk/box-recipes/garlic--thyme-roast-potatoes-2024
+- Baked Bree, Roasted Potatoes: https://bakedbree.com/roasted-potatoes-recipe
+- Williams Sonoma, Crispy Roasted Potatoes with Thyme: https://www.williams-sonoma.com/recipe/crispy-roasted-potatoes-with-thyme.html
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

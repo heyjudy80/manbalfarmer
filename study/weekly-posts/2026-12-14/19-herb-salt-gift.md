@@ -51,10 +51,11 @@ status: 사장님 확인 대기
 
 ---
 
-**참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
-- [Garden in the Kitchen, Homemade Herb Salt](https://gardeninthekitchen.com/homemade-herb-salt/)
-- [Homemade & Yummy, Fresh Herb Salt](https://homemadeandyummy.com/fresh-herb-salt/)
-- [Our Best Bites, Fresh Herb Flavored Salts](https://ourbestbites.com/fresh-herb-flavored-salts/)
-- [HGTV, How to Make Lemon-Thyme Salt](https://www.hgtv.com/design/make-and-celebrate/handmade/how-to-make-lemon-thyme-salt)
+<!-- 참고한 자료 (화면에 보이지 않게 주석으로 보관, 사장님 요청 2026-12-14)
+- Garden in the Kitchen, Homemade Herb Salt: https://gardeninthekitchen.com/homemade-herb-salt/
+- Homemade & Yummy, Fresh Herb Salt: https://homemadeandyummy.com/fresh-herb-salt/
+- Our Best Bites, Fresh Herb Flavored Salts: https://ourbestbites.com/fresh-herb-flavored-salts/
+- HGTV, How to Make Lemon-Thyme Salt: https://www.hgtv.com/design/make-and-celebrate/handmade/how-to-make-lemon-thyme-salt
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*

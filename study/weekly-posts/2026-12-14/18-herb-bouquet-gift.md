@@ -50,10 +50,11 @@ status: 사장님 확인 대기
 
 ---
 
-**참고한 자료** (해외 자료의 내용을 우리말로 다시 정리했습니다)
-- [Gardening Know How, Herb Bundle Bouquet](https://gardeningknowhow.com/garden-how-to/projects/herb-bouquet.htm)
-- [Mississippi State University Extension, Herbs as Gifts](https://extension.msstate.edu/lawn-and-garden/herb-gardens/herbs-gifts)
-- [Garden Therapy, DIY Herbal Bouquets](https://gardentherapy.ca/diy-gorgeous-herbal-bouquets/)
-- [University of Illinois Extension, Add a dash of herbs to floral bouquets](https://extension.illinois.edu/news-releases/add-dash-herbs-spice-floral-bouquets)
+<!-- 참고한 자료 (화면에 보이지 않게 주석으로 보관, 사장님 요청 2026-12-14)
+- Gardening Know How, Herb Bundle Bouquet: https://gardeningknowhow.com/garden-how-to/projects/herb-bouquet.htm
+- Mississippi State University Extension, Herbs as Gifts: https://extension.msstate.edu/lawn-and-garden/herb-gardens/herbs-gifts
+- Garden Therapy, DIY Herbal Bouquets: https://gardentherapy.ca/diy-gorgeous-herbal-bouquets/
+- University of Illinois Extension, Add a dash of herbs to floral bouquets: https://extension.illinois.edu/news-releases/add-dash-herbs-spice-floral-bouquets
+-->
 
 *이 글의 사진은 AI로 만든 연출 이미지이며, 실제 맨발의농부 상품 사진이 아닙니다.*
