@@ -24,7 +24,7 @@ module.exports = {
   },
   // 검색엔진 소유 확인 코드 (도메인 연결 후 입력)
   // 방문자 통계 코드 (사장님께 받으면 입력)
-  gaId: "",
+  gaId: "G-SXVJQ4ETCX",
   naverAnalyticsId: "",
   naverVerification: "a13eaa58b2eb4262808703639d5e54e37842de67",
   press: [
