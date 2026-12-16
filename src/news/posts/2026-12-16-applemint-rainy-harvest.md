@@ -5,6 +5,8 @@ category: 수확·출고 소식
 summary: 겨울비가 내리는 날에도 하우스 안 애플민트는 싱그럽게 자라고 있어요. 주문 들어온 날 바로 수확해서 향 그대로 보내 드립니다.
 herb: applemint-deco
 thumbnail: /assets/uploads/applemint-rainy-2026-12-16-1.webp
+fromInstagram: true
+instagram: https://www.instagram.com/reel/DhAVcPxNlIA/
 ---
 비 오는 날, 하우스 안 **애플민트**는 어떨까요? 빗소리 속에서도 연둣빛 잎이 빼곡하게, 싱그럽게 자라고 있어요.
 
