@@ -5,6 +5,8 @@ category: 허브버킷 체험
 summary: 겨울비가 내린 날, 빗물에 반짝이는 길과 안개 낀 산이 어우러진 허브버킷의 조용한 풍경을 담았어요.
 herb: rosemary
 thumbnail: /assets/uploads/rainy-day-2026-12-16-1.webp
+fromInstagram: true
+instagram: https://www.instagram.com/reel/DhAUZ94Bky6/
 ---
 오늘은 비가 와요. 촉촉하게 젖은 길을 따라 허브버킷을 천천히 걸어 봤어요.
 
