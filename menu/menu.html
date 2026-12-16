@@ -14,10 +14,10 @@
   body{font-family:'Noto Sans KR',sans-serif;color:var(--ink);background:#fff;
        -webkit-print-color-adjust:exact;print-color-adjust:exact}
   .page{width:210mm;height:297mm;padding:11mm;}
-  .frame{height:100%;background:#fff;border:2.4px solid var(--ink);position:relative;padding:15mm 14mm 11mm;}
+  .frame{height:100%;background:#fff;border:2.4px solid var(--ink);position:relative;padding:12mm 14mm 11mm;}
   .frame::after{content:"";position:absolute;inset:2.4mm;border:1.1px solid var(--brown);pointer-events:none}
 
-  header{text-align:center;margin-bottom:8mm}
+  header{text-align:center;margin-bottom:6mm}
   .eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:19px;color:var(--brown);letter-spacing:.06em}
   h1{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:68px;letter-spacing:.32em;line-height:1;margin:2mm 0 3mm .32em}
   .orn{display:flex;align-items:center;justify-content:center;gap:4mm;color:var(--brown)}
@@ -28,7 +28,7 @@
   .cols{display:grid;grid-template-columns:1fr 1fr;column-gap:11mm;position:relative}
   .cols::before{content:"";position:absolute;left:50%;top:2mm;bottom:2mm;width:1.2px;background:var(--line)}
 
-  section{margin-bottom:8.5mm}
+  section{margin-bottom:7mm}
   .sh{display:flex;align-items:center;gap:3mm;margin-bottom:3mm;padding-bottom:2mm;border-bottom:2.4px solid var(--ink)}
   .sh h2{font-family:'Gowun Batang',serif;font-weight:700;font-size:23px;letter-spacing:.05em}
   .sh .en{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:18px;color:var(--brown);padding-top:1mm}
@@ -36,11 +36,12 @@
   .sh .tag.hot{background:var(--hot)}
 
   ul{list-style:none}
-  li{display:flex;align-items:baseline;font-size:15.5px;padding:1.85mm 0}
+  li{display:flex;align-items:baseline;font-size:15.5px;padding:1.45mm 0}
   li .n{font-weight:700;white-space:nowrap}
   li .dots{flex:1;border-bottom:2px dotted var(--line);margin:0 2.4mm;transform:translateY(-3px)}
   li .p{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:20px;min-width:8mm;text-align:right;font-variant-numeric:lining-nums}
   .gap{height:2.6mm}
+  li .n small{font-size:10.5px;font-weight:500;color:var(--soft);margin-left:1.6mm}
   /* coffee: two price columns aligned under HOT / ICE pills */
   .sh .colh{width:13mm;text-align:center;font-size:11px;font-weight:700;letter-spacing:.1em;color:#fff;background:var(--green);border-radius:20px;padding:.8mm 0}
   .sh .colh.hot{margin-left:auto;background:var(--hot)}
@@ -83,11 +84,15 @@
       </section>
 
       <section>
-        <div class="sh"><h2>라떼</h2><span class="en">Non-Coffee Latte</span><span class="tag hot">HOT</span></div>
+        <div class="sh"><h2>시원한 음료</h2><span class="en">Iced Drinks</span><span class="tag">ICE</span></div>
         <ul>
           <li><span class="n">초코라떼</span><span class="dots"></span><span class="p">4.5</span></li>
           <li><span class="n">곡물라떼</span><span class="dots"></span><span class="p">5.0</span></li>
           <li><span class="n">녹차라떼</span><span class="dots"></span><span class="p">5.0</span></li>
+          <li><span class="n">밀크티</span><span class="dots"></span><span class="p">5.0</span></li>
+          <li><span class="n">복숭아 아이스티</span><span class="dots"></span><span class="p">3.5</span></li>
+          <li><span class="n">아샷추<small>아이스티 + 샷</small></span><span class="dots"></span><span class="p">4.8</span></li>
+          <li><span class="n">얼박사<small>얼음 + 박카스 + 사이다</small></span><span class="dots"></span><span class="p">4.0</span></li>
         </ul>
       </section>
     </div>
@@ -120,6 +125,8 @@
           <li><span class="n">레몬 · 생강 · 레몬생강 티</span><span class="dots"></span><span class="p">4.5</span></li>
           <li><span class="n">문경 오미자 티</span><span class="dots"></span><span class="p">5.0</span></li>
           <li><span class="n">핫초코</span><span class="dots"></span><span class="p">5.0</span></li>
+          <li><span class="n">말차라떼</span><span class="dots"></span><span class="p">6.0</span></li>
+          <li><span class="n">얼그레이 밀크티</span><span class="dots"></span><span class="p">5.0</span></li>
         </ul>
       </section>
     </div>
