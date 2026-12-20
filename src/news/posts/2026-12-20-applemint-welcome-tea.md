@@ -5,6 +5,8 @@ category: 허브 활용팁
 summary: 허브버킷 웰컴티는 애플민트 잎을 가볍게 씻어 우려 낸 차예요. 어렵지 않으니 음료용 애플민트로 집에서도 편하게 즐겨 보세요.
 herb: applemint-drink
 thumbnail: /assets/uploads/applemint-tea-2026-12-20-1.webp
+fromInstagram: true
+instagram: https://www.instagram.com/reel/DhK8UEHBxf-/
 ---
 허브차라고 하면 어렵게 느껴지시나요? **애플민트 차는 하나도 어렵지 않아요.** 허브버킷에서 손님들께 내 드리고 있는 **웰컴티**가 바로 이 차예요.
 
