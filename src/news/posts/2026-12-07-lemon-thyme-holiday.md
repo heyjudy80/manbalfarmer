@@ -40,7 +40,7 @@ thumbnail: /assets/uploads/xmas-2026/08-lemon-thyme-chicken.webp
 ![한눈에 보는 요약](/assets/uploads/xmas-2026/08-lemon-thyme-holiday.webp)
 *한눈에 보는 요약 카드*
 
-## 맨발의농부 추천: 데코용 레몬타임 생잎 30g
+## 맨발의농부 추천: 데코용 레몬타임 30g
 맨발의농부에서 로즈마리 다음으로 많이 찾으시는 허브예요. 애플민트와 함께 받을 수 있는 '허브모듬 2종 세트'도 있어요.
 
 충남 예산 무농약 인증 농장에서 평일 낮 12시 전 주문은 그날 수확해 당일 발송합니다.

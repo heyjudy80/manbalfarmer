@@ -83,7 +83,6 @@ collections:
               - { label: 아이콘(이모지), name: icon, widget: string }
               - { label: 포장 단위, name: specs, widget: list, field: { label: 단위, name: spec, widget: string } }
               - { label: 스마트스토어 상품 주소, name: smartstore, widget: string }
-              - { label: 쿠팡 상품 주소, name: coupang, widget: string, required: false }
               - { label: 설명, name: desc, widget: text }
               - { label: 추천 활용, name: usage, widget: string }
               - { label: 추천 고객, name: target, widget: string }

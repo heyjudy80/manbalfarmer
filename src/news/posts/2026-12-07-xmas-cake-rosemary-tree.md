@@ -42,7 +42,7 @@ thumbnail: /assets/uploads/xmas-2026/01a-cake-forest.webp
 ![한눈에 보는 요약](/assets/uploads/xmas-2026/01-xmas-cake-rosemary-tree.webp)
 *한눈에 보는 요약 카드*
 
-## 맨발의농부 추천: 데코용 로즈마리 생잎 50g
+## 맨발의농부 추천: 데코용 로즈마리 50g
 케이크 장식에는 잎이 풍성한 가지 끝부분을 골라 쓰세요. 50g이면 홀케이크 여러 개를 장식할 수 있는 넉넉한 양이에요.
 
 충남 예산 무농약 인증 농장에서 평일 낮 12시 전 주문은 그날 수확해 당일 발송합니다.

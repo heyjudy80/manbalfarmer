@@ -104,7 +104,6 @@
         box.appendChild(a);
       };
       mk(h.smartstore, "스마트스토어 구매", "smartstore", true);
-      if (h.coupang) mk(h.coupang, "쿠팡 구매", "coupang", false);
       track("herb_view", { herb: h.id });
       openModal("herbModal");
     });

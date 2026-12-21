@@ -40,19 +40,15 @@ permalink: /
       </div>
       <p class="text-base font-semibold text-sage sm:text-lg">카페·베이커리 사장님, 허브가 금방 시들어 버리셨나요?</p>
       <h1 class="mt-2 text-3xl font-bold leading-snug tracking-tight text-forest sm:text-4xl lg:text-[42px]">
-        아침에 딴 무농약 생허브,<br />
+        아침에 딴 무농약 허브,<br />
         그날 바로 보내 드립니다
       </h1>
       <p class="mt-4 text-[15px] leading-relaxed text-forest/80 sm:text-base">
-        충남 예산에서 로즈마리, 애플민트, 스피아민트, 커먼타임, 레몬타임, 학자스민, 캣닢을 키우고 스머지스틱까지 판매하는 무농약 인증 생허브 농장입니다.
+        충남 예산에서 로즈마리, 애플민트, 스피아민트, 커먼타임, 레몬타임, 학자스민, 캣닢을 키우고 스머지스틱까지 판매하는 무농약 인증 허브 농장입니다.
         카페·베이커리의 음료와 케이크 장식, 가정의 요리, 반려묘 보호자를 위한 캣닢까지 필요한 만큼 소량으로도 주문할 수 있습니다.
       </p>
       <div class="mt-7 flex flex-wrap gap-3">
-        {%- if site.coupang %}
-        <button type="button" data-open="channelModal" class="inline-flex min-h-[48px] items-center rounded-full bg-harvest px-6 text-[15px] font-bold text-white shadow-sm transition hover:bg-harvestdark">구매하러 가기 →</button>
-        {%- else %}
         <a href="{{ site.smartstore | track('hero') }}" data-track="store" data-channel="smartstore" data-herb="hero" target="_blank" rel="noopener" class="inline-flex min-h-[48px] items-center rounded-full bg-harvest px-6 text-[15px] font-bold text-white shadow-sm transition hover:bg-harvestdark">스마트스토어에서 구매하기 →</a>
-        {%- endif %}
         <a href="#herbs" class="inline-flex min-h-[48px] items-center rounded-full border border-forest/25 bg-white px-5 text-[15px] font-semibold text-forest transition hover:border-forest hover:bg-sand">허브 9종 둘러보기</a>
       </div>
       <ul class="mt-8 grid grid-cols-1 gap-2.5 border-t border-line pt-6 text-sm text-forest sm:grid-cols-3 sm:gap-4">
@@ -65,7 +61,7 @@ permalink: /
       <div class="overflow-hidden rounded-3xl border border-line bg-sand shadow-sm">
         <picture>
           <source type="image/webp" srcset="/assets/img/hero-800.webp 800w, /assets/img/hero-1200.webp 1200w" sizes="(min-width: 1024px) 560px, 100vw" />
-          <img src="/assets/img/hero-1200.jpg" width="1200" height="670" fetchpriority="high" alt="당일 수확한 로즈마리, 애플민트, 타임 등 무농약 생허브 바구니" class="h-64 w-full object-cover sm:h-80 lg:h-[420px]" />
+          <img src="/assets/img/hero-1200.jpg" width="1200" height="670" fetchpriority="high" alt="당일 수확한 로즈마리, 애플민트, 타임 등 무농약 허브 바구니" class="h-64 w-full object-cover sm:h-80 lg:h-[420px]" />
         </picture>
       </div>
     </div>
@@ -84,7 +80,7 @@ permalink: /
       </article>
       <article class="rounded-2xl border border-line bg-white p-6">
         <h3 class="text-lg font-bold text-forest">무농약 인증 재배</h3>
-        <p class="mt-2 text-sm leading-relaxed text-forest/75">음료에 직접 담그고 케이크·요리에 그대로 올리는 생허브이기에 더욱 까다롭게 키웁니다. {{ site.cert.issuer }}의 무농약농산물 인증({{ site.cert.number }})을 받아 관리합니다.</p>
+        <p class="mt-2 text-sm leading-relaxed text-forest/75">음료에 직접 담그고 케이크·요리에 그대로 올리는 허브이기에 더욱 까다롭게 키웁니다. {{ site.cert.issuer }}의 무농약농산물 인증({{ site.cert.number }})을 받아 관리합니다.</p>
         <button type="button" data-open="certModal" class="mt-3 text-xs font-semibold text-sage underline">인증서 보기</button>
       </article>
       <article class="rounded-2xl border border-line bg-white p-6">
@@ -221,5 +217,5 @@ permalink: /
 </section>
 
 <script id="herbData" type="application/json">
-[{%- for h in herbs.items %}{"id":{{ h.id | json | safe }},"name":{{ h.name | json | safe }},"icon":{{ h.icon | json | safe }},"badge":{{ h.badge | json | safe }},"desc":{{ h.desc | json | safe }},"usage":{{ h.usage | json | safe }},"target":{{ h.target | json | safe }},"storage":{{ h.storage | json | safe }},"specs":{{ h.specs | json | safe }},"smartstore":{{ (h.smartstore or site.smartstore) | track(h.id) | json | safe }},"coupang":{{ (h.coupang or site.coupang) | json | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]
+[{%- for h in herbs.items %}{"id":{{ h.id | json | safe }},"name":{{ h.name | json | safe }},"icon":{{ h.icon | json | safe }},"badge":{{ h.badge | json | safe }},"desc":{{ h.desc | json | safe }},"usage":{{ h.usage | json | safe }},"target":{{ h.target | json | safe }},"storage":{{ h.storage | json | safe }},"specs":{{ h.specs | json | safe }},"smartstore":{{ (h.smartstore or site.smartstore) | track(h.id) | json | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]
 </script>

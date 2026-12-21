@@ -38,7 +38,7 @@ thumbnail: /assets/uploads/xmas-2026/06-shortbread.webp
 ![한눈에 보는 요약](/assets/uploads/xmas-2026/06-xmas-cookie-herb-shortbread.webp)
 *한눈에 보는 요약 카드*
 
-## 맨발의농부 추천: 데코용 로즈마리 생잎 50g + 데코용 커먼타임 30g
+## 맨발의농부 추천: 데코용 로즈마리 50g + 데코용 커먼타임 30g
 쿠키 반죽에는 소량만 들어가요. 남은 허브로 포장 장식이나 케이크 장식까지 활용하세요.
 
 충남 예산 무농약 인증 농장에서 평일 낮 12시 전 주문은 그날 수확해 당일 발송합니다.

@@ -7,8 +7,8 @@ pagination:
   addAllPagesToCollections: true
 permalink: "/herbs/{{ herb.id }}/"
 eleventyComputed:
-  title: "{{ herb.name }} 생허브 ({{ herb.subtitle }})"
-  description: "{{ herb.name }} 무농약 생허브 당일 수확·당일 발송. {{ herb.desc }} 포장: {{ herb.specs | join(', ') }}."
+  title: "{{ herb.name }} ({{ herb.subtitle }}) — 무농약 허브"
+  description: "{{ herb.name }} 무농약 허브 당일 수확·당일 발송. {{ herb.desc }} 포장: {{ herb.specs | join(', ') }}."
 ---
 {%- set related = [] %}
 {%- for p in collections.news %}{% if p.data.herb == herb.id %}{% set related = (related.push(p), related) %}{% endif %}{% endfor %}
@@ -32,11 +32,22 @@ eleventyComputed:
 
   <div class="mt-6 flex flex-wrap gap-3">
     <a href="{{ (herb.smartstore or site.smartstore) | track(herb.id) }}" data-track="store" data-channel="smartstore" data-herb="{{ herb.id }}" target="_blank" rel="noopener" class="flex-1 rounded-full bg-forest px-6 py-3 text-center text-sm font-semibold text-cream transition hover:bg-moss">스마트스토어에서 구매</a>
-    {%- if herb.coupang or site.coupang %}
-    <a href="{{ herb.coupang or site.coupang }}" data-track="store" data-channel="coupang" data-herb="{{ herb.id }}" target="_blank" rel="noopener" class="flex-1 rounded-full border border-forest/25 bg-white px-6 py-3 text-center text-sm font-semibold text-forest transition hover:bg-sand">쿠팡에서 구매</a>
-    {%- endif %}
     <button type="button" data-open="quoteModal" class="rounded-full border border-line px-5 py-3 text-sm font-semibold text-forest hover:bg-sand">대량 문의</button>
   </div>
+
+  {%- if herb.faq and herb.faq.length %}
+  <section class="mt-10">
+    <h2 class="text-lg font-bold text-forest">자주 묻는 질문</h2>
+    <div class="mt-3 space-y-3">
+      {%- for f in herb.faq %}
+      <div class="rounded-2xl border border-line bg-white p-5 text-sm">
+        <p class="font-semibold text-forest">Q. {{ f.q }}</p>
+        <p class="mt-1.5 text-forest/80">{{ f.a }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endif %}
 
   {%- if related.length %}
   <section class="mt-12">
