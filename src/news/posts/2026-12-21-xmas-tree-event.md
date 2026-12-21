@@ -16,7 +16,7 @@ instagram: https://www.instagram.com/reel/DhM5JH5uvT0/
 
 ![미니트리 만들기 체험 모습](/assets/uploads/xmas-tree-event-2026-12-21-2.webp)
 
-초록 로즈마리 가지를 하나하나 꽂고, 팔각과 솔방울, 빨간 리본으로 예쁘게 꾸며 주면 완성이에요. 가족, 친구와 함께 오셔서 연말 추억을 만들어 가셨어요.
+초록 로즈마리 가지를 하나하나 꽂고, 팔각과 솔방울, 빨간 리본으로 예쁘게 꾸며 주면 완성이에요. 가족, 친구와 함께하기 좋은 체험이에요.
 
 ![체험 재료](/assets/uploads/xmas-tree-event-2026-12-21-3.webp)
 
