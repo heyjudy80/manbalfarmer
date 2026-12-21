@@ -1,7 +1,7 @@
 /**
  * 맨발의농부 허브버킷 구글 블로그 연결 (Google Apps Script)
  * - Claude가 이 웹 앱 주소로 글(제목·HTML·라벨)을 보내면 구글 블로그에 "임시 글"로 저장합니다.
- * - 바로 공개(게시)는 하지 않습니다. 사장님이 블로그에서 확인 후 [게시]를 누릅니다.
+ * - 게시(공개)는 사장님이 "게시해 줘"라고 한 글만 합니다 (action: publish).
  * - 이 블로그(BLOG_URL) 말고 다른 블로그에는 쓰지 않습니다.
  */
 const BLOG_URL = 'https://herbbucket.blogspot.com/';
