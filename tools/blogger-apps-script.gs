@@ -28,7 +28,16 @@ function doPost(e) {
     const id = blogId_();
     const body = { title: d.title, content: d.html, labels: d.labels || [] };
     let post;
-    if (d.postId) {
+    if (d.action === 'list') {
+      // 글 목록(임시·게시) 보기
+      const r = api_('get', '/blogs/' + id + '/posts?status=draft&status=live&fetchBodies=false&maxResults=100');
+      const items = (r.items || []).map(function (p) { return { postId: p.id, title: p.title, status: p.status }; });
+      return ContentService.createTextOutput(JSON.stringify({ ok: true, items: items, error: r.error })).setMimeType(ContentService.MimeType.JSON);
+    }
+    if (d.action === 'publish') {
+      // 사장님이 '게시해 달라'고 한 임시 글만 게시
+      post = api_('post', '/blogs/' + id + '/posts/' + d.postId + '/publish');
+    } else if (d.postId) {
       // 이미 있는 임시 글 고치기
       post = api_('patch', '/blogs/' + id + '/posts/' + d.postId, body);
     } else {
